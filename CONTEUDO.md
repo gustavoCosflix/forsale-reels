@@ -107,3 +107,5 @@ Este prompt parte de um resultado real. Preencha só com o que você consegue mo
 1. Carrossel. 2. Reel de 30s. 3. Post estático. 4. Reel de 7s. Um por dia.
 
 Para gerar as artes de novo: `bash gerador/gerar.sh`
+
+Reels ilustrados: `bash gerador/reel.sh checagens` ou `bash gerador/reel.sh desconto` (saem em `posts/`, um para cada rede)

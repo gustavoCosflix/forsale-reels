@@ -1,7 +1,7 @@
-// uso: node checagens.js pasta [quadros de teste separados por virgula]
-const {chromium}=require('playwright');const fs=require('fs');const [,,dir,test]=process.argv;const N=857,W=4;
+// uso: node quadros.js roteiro pasta [quadros de teste separados por virgula]
+const {chromium}=require('playwright');const fs=require('fs');const [,,rot,dir,test]=process.argv;const N=857,W=4;
 (async()=>{for(const v of ['ig','fb'])fs.mkdirSync(`${dir}/${v}`,{recursive:true});const b=await chromium.launch();
-const run=async(v,fs_)=>{const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{throw e});await p.goto(`file://${__dirname}/cena.html?v=${v}`);await p.evaluate(()=>{draw(0);return document.fonts.ready});
+const run=async(v,fs_)=>{const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{throw e});await p.goto(`file://${__dirname}/cena.html?r=${rot}&v=${v}`);await p.evaluate(()=>{draw(0);return document.fonts.ready});
 for(const f of fs_){await p.evaluate(t=>draw(t),f/30);await p.screenshot({path:`${dir}/${v}/${String(f).padStart(4,'0')}.jpg`,type:'jpeg',quality:94})}await p.close()};
 if(test)await run('ig',test.split(',').map(Number));else{
 const ini=Math.floor(34*60/84*30)-1;const J=[];for(let i=0;i<N;i++)J.push(['ig',i]);for(let i=ini;i<N;i++)J.push(['fb',i]);
