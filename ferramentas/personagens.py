@@ -1815,10 +1815,14 @@ def _leva(d0, h0, d1, h1):
     return _base(d1, h1) @ _base(d0, h0).transposed()
 
 
+EXTRAS = {}      # (personagem, nome_da_pose) -> dict no formato de tabela(); poses criadas por cena (ver render.py)
+
+
 def _resolve(rig, nome):
     """-> dict osso: (loc|None, quat) em matrix_basis."""
     E, X = rig["_E"], rig["_X"]
-    p = tabela(rig["nome"])[nome]
+    p = EXTRAS.get((rig["nome"], nome)) or tabela(rig["nome"])[nome]
+    rig["_falta"] = {}
     bones = rig["armature"].data.bones
     H = {b.name: b.head_local.copy() for b in bones}
     G, Pz = {}, {}
@@ -1852,14 +1856,14 @@ def _resolve(rig, nome):
         G["ctrl_joelho." + l] = I
         qx = Pz["quadril"] + G["quadril"] @ (H["coxa." + l] - H["quadril"])
         meio = (qx + T) / 2
-        Pz["ctrl_joelho." + l] = meio + Vector((sg * .10, -.75, .02 if nome != "caido" else .65))
+        Pz["ctrl_joelho." + l] = meio + Vector((sg * p.get("joelho_fora", .10), -.75, .02 if nome != "caido" else .65))
     for l, sg in (("L", 1), ("R", -1)):
         a = p[l]
         om = p.get("ombros", (0, 0))[0 if l == "L" else 1]
         filho("ombro." + l, "peito", _R(0, -sg * om, 0))
         filho("braco." + l, "ombro." + l)
         S = Pz["braco." + l]
-        M = I if p.get("mundo") else G["peito"]
+        M = I if p.get("mundo") or a.get("alvo") else G["peito"]
         dirv = lambda t: M @ Vector((sg * t[0], -t[1], t[2]))
         L1, L2 = E["Lu"], E["Lf"]
         L = L1 + L2
@@ -1872,6 +1876,10 @@ def _resolve(rig, nome):
             u = v.normalized(); po = Pz["ctrl_joelho." + l] - kn; po = (po - u * po.dot(u)).normalized()
             jo = kn + u * ca + po * alt
             W = jo + Vector((sg * .035, -.050, .085)) * (1 if E["hx"] == 1 else .72)
+        elif a.get("alvo"):                                    # palma no ponto (x, frente, z) da raiz, em metros
+            x, fr, z = a["alvo"]
+            W = Vector((x, -fr, z)) - dirv(a["d"]).normalized() * E["mao"]["pl"] * .85 - dirv(a["n"]).normalized() * E["mao"]["pt"] * 1.05
+            rig["_falta"][l] = (W - S).length - L * .985
         elif a.get("chao"):
             W = Vector((S.x + sg * a["chao"][0], S.y - a["chao"][1] * kperna, .052 if E["hx"] == 1 else .036))
         else:
@@ -1979,7 +1987,7 @@ def _grava_pose(rig, B, frame, nome):
 def pose(rig, nome, frame, transicao=9, espelhar=False):
     """Chega na pose `nome` em `frame`. A pose anterior fica segura até `frame - transicao`
     (transicao=None: interpola desde a chave anterior). espelhar=True troca os lados."""
-    assert nome in POSES, nome
+    assert nome in POSES or (rig["nome"], nome) in EXTRAS, nome
     B = _resolve(rig, nome)
     if espelhar:
         B = _espelha(rig, B)
