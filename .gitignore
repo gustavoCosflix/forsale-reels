@@ -1,0 +1,6 @@
+__pycache__/
+*.blend1
+frames/
+tmp/
+*.blend
+*.exr

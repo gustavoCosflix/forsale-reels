@@ -1,0 +1,213 @@
+{
+  "titulo": "Irmãos Abacaxi, capítulo 1: O Mais Forte do Morro",
+  "cenas": [
+    {
+      "id": "cena01",
+      "cenario": "laje",
+      "luz": "dia",
+      "acao": "Os dois na laje, de frente um para o outro. Caxinho já começa apontando para o irmão. Tenta erguer o halter de lata, cai sentado, e Abacaxão se aproxima e põe a mão no ombro dele.",
+      "falas": [
+        {
+          "id": "c01_f01",
+          "personagem": "caxinho",
+          "texto": "Amanhã eu acabo com você, meu irmão!",
+          "emocao": "bravo",
+          "gesto": "apontando"
+        },
+        {
+          "id": "c01_f02",
+          "personagem": "abacaxao",
+          "texto": "Você, Caxinho? Nem levanta esse peso!",
+          "emocao": "feliz",
+          "gesto": "bracos_cruzados"
+        },
+        {
+          "id": "c01_f03",
+          "personagem": "caxinho",
+          "texto": "Levanto sim! Ai, minhas costas!",
+          "emocao": "surpreso",
+          "gesto": "caido"
+        },
+        {
+          "id": "c01_f04",
+          "personagem": "abacaxao",
+          "texto": "Calma, eu te ajudo, irmão.",
+          "emocao": "feliz",
+          "gesto": "mao_no_ombro"
+        },
+        {
+          "id": "c01_f05",
+          "personagem": "caxinho",
+          "texto": "Eu ainda vou ser o mais forte!",
+          "emocao": "bravo",
+          "gesto": "flexao_biceps"
+        }
+      ]
+    },
+    {
+      "id": "cena02",
+      "cenario": "laje",
+      "luz": "entardecer",
+      "acao": "Fim de tarde na véspera do torneio. Abacaxão se oferece para treinar o irmão. Caxinho pede uma demonstração cansativa; Abacaxão topa sorrindo e fecha a cena já erguendo o peso.",
+      "falas": [
+        {
+          "id": "c02_f01",
+          "personagem": "abacaxao",
+          "texto": "Amanhã tem o torneio. Vou te treinar!",
+          "emocao": "feliz",
+          "gesto": "falando_a"
+        },
+        {
+          "id": "c02_f02",
+          "personagem": "caxinho",
+          "texto": "Mas você também compete. Por que me ajuda?",
+          "emocao": "surpreso",
+          "gesto": "falando_b"
+        },
+        {
+          "id": "c02_f03",
+          "personagem": "abacaxao",
+          "texto": "Porque eu sempre cuido de você.",
+          "emocao": "feliz",
+          "gesto": "mao_no_ombro"
+        },
+        {
+          "id": "c02_f04",
+          "personagem": "caxinho",
+          "texto": "Então levanta cem vezes, pra eu aprender!",
+          "emocao": "malicioso",
+          "gesto": "apontando"
+        },
+        {
+          "id": "c02_f05",
+          "personagem": "abacaxao",
+          "texto": "Cem? Deixa comigo!",
+          "emocao": "feliz",
+          "gesto": "levantando_peso"
+        }
+      ]
+    },
+    {
+      "id": "cena03",
+      "cenario": "laje",
+      "luz": "entardecer",
+      "acao": "Mais tarde, mesma laje. Abacaxão termina exausto, agradece ao irmão e sai andando (andando_a, andando_b) para fora do quadro. Só depois que ele sai, Caxinho fica sozinho, olha para a câmera e conta o plano.",
+      "falas": [
+        {
+          "id": "c03_f01",
+          "personagem": "abacaxao",
+          "texto": "Noventa e nove, cem! Acabaram meus braços.",
+          "emocao": "triste",
+          "gesto": "cansado"
+        },
+        {
+          "id": "c03_f02",
+          "personagem": "caxinho",
+          "texto": "Perfeito! Descansa, que eu arrumo os pesos.",
+          "emocao": "feliz",
+          "gesto": "falando_a"
+        },
+        {
+          "id": "c03_f03",
+          "personagem": "abacaxao",
+          "texto": "Você é o melhor irmão do mundo.",
+          "emocao": "feliz",
+          "gesto": "mao_no_ombro"
+        },
+        {
+          "id": "c03_f04",
+          "personagem": "caxinho",
+          "texto": "Coitado. O dele vai cheio de cimento. O meu vai vazio!",
+          "emocao": "malicioso",
+          "gesto": "falando_b"
+        }
+      ]
+    },
+    {
+      "id": "cena04",
+      "cenario": "rua",
+      "luz": "dia",
+      "acao": "Dia seguinte, embaixo da faixa do torneio. Um halter de lata no chão na frente de cada um. Abacaxão se curva sobre o dele e não consegue erguer. Caxinho levanta o seu num movimento só, sem esforço.",
+      "falas": [
+        {
+          "id": "c04_f01",
+          "personagem": "caxinho",
+          "texto": "Chegou a hora! Um peso pra cada um.",
+          "emocao": "feliz",
+          "gesto": "falando_a"
+        },
+        {
+          "id": "c04_f02",
+          "personagem": "abacaxao",
+          "texto": "Boa sorte, Caxinho. Que vença o mais forte!",
+          "emocao": "feliz",
+          "gesto": "mao_no_ombro"
+        },
+        {
+          "id": "c04_f03",
+          "personagem": "caxinho",
+          "texto": "Pode ir primeiro, irmão.",
+          "emocao": "malicioso",
+          "gesto": "bracos_cruzados"
+        },
+        {
+          "id": "c04_f04",
+          "personagem": "abacaxao",
+          "texto": "Que peso é esse? Não sai do chão!",
+          "emocao": "surpreso",
+          "gesto": "cansado"
+        },
+        {
+          "id": "c04_f05",
+          "personagem": "caxinho",
+          "texto": "Olha pra mim, então!",
+          "emocao": "feliz",
+          "gesto": "levantando_peso"
+        }
+      ]
+    },
+    {
+      "id": "cena05",
+      "cenario": "rua",
+      "luz": "dia",
+      "acao": "Continuação direta da cena 4. Caxinho comemora e larga o halter, que bate no chão com som de lata oca. Abacaxão percebe. Caxinho confessa sem vergonha. Abacaxão cruza os braços e dá a notícia; o sorriso do Caxinho some. Segurar um segundo no susto e cortar.",
+      "falas": [
+        {
+          "id": "c05_f01",
+          "personagem": "caxinho",
+          "texto": "Ganhei! Sou o mais forte do morro!",
+          "emocao": "feliz",
+          "gesto": "comemorando"
+        },
+        {
+          "id": "c05_f02",
+          "personagem": "abacaxao",
+          "texto": "Esse peso está vazio! Você me enganou, Caxinho?",
+          "emocao": "bravo",
+          "gesto": "apontando"
+        },
+        {
+          "id": "c05_f03",
+          "personagem": "caxinho",
+          "texto": "Enganei. O campeão agora sou eu!",
+          "emocao": "malicioso",
+          "gesto": "flexao_biceps"
+        },
+        {
+          "id": "c05_f04",
+          "personagem": "abacaxao",
+          "texto": "Então, amanhã, o campeão enfrenta o gigante Jacão.",
+          "emocao": "neutro",
+          "gesto": "bracos_cruzados"
+        },
+        {
+          "id": "c05_f05",
+          "personagem": "caxinho",
+          "texto": "Gigante? Que gigante?",
+          "emocao": "surpreso",
+          "gesto": "parado"
+        }
+      ]
+    }
+  ]
+}
