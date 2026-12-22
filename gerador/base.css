@@ -1,0 +1,6 @@
+@font-face{font-family:M;src:url(montserrat-latin-wght-normal.woff2);font-weight:100 900}
+*{box-sizing:border-box;margin:0}
+body{font-family:M;background:#120b07;color:#fff;overflow:hidden}
+.logo{font-weight:900;font-style:italic;font-size:46px;letter-spacing:-1px}.logo i{color:#ff7a1a}
+.logo small{display:block;font:700 17px M;letter-spacing:6px;color:#ffb37a;margin-top:2px}
+b,.o{color:#ff7a1a}

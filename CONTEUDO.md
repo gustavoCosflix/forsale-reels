@@ -1,0 +1,109 @@
+# ForSale: conteúdo para Instagram e Facebook
+
+Nicho: achadinhos. Público: quem compra online e quer gastar pouco. Destino: canal do WhatsApp.
+
+## 1. Conteúdo viral: 5 ideias
+
+Formatos citados em listas de tendências de dezembro/2026 (blogs de marketing, não dados oficiais do Instagram).
+
+1. **"O que fica em 2026"**: 3 hábitos de compra que você não leva pra 2027.
+2. **Tela dividida**: mesmo produto, duas lojas, preço final na tela.
+3. **"Meu ano em compras"**: a melhor, a pior e a que nunca saiu da caixa.
+4. **"Você que..."**: "Você que tem 14 itens parados no carrinho". Marque o amigo.
+5. **Expectativa x realidade**: foto do anúncio e o produto na sua mão.
+
+## 2. Dores em ganchos (até 10 palavras)
+
+| Dor | Gancho |
+|---|---|
+| Frete caro | O frete comeu seu desconto. De novo. |
+| Desconto falso | Esse "50% OFF" pode sair mais caro. |
+| Produto ruim | A foto era linda. Aí a caixa chegou. |
+| Medo de golpe | Vendedor pediu Pix por fora? Fecha a conversa. |
+| Compra por impulso | Você queria isso ontem? Então por que comprar hoje? |
+| Avaliação duvidosa | Cinco estrelas e nenhuma foto? Desconfie. |
+| Cupom que não entra | Seu cupom sumiu na hora de pagar? |
+| Excesso de opção | Duas horas procurando. Zero coisas compradas. |
+| Atraso na entrega | O presente chega depois da festa? |
+| Arrependimento | Comprou online e se arrependeu? Você tem 7 dias. |
+
+## 3. Reel de 30 segundos: `posts/reel-30s.mp4`
+
+- **Gancho (0-3s):** Esse "50% OFF" pode sair mais caro.
+- **História (3-18s):** Você vê a oferta. "Faltam 3 minutos!" Loja A: R$ 49 + R$ 25 de frete = R$ 74. Loja B: R$ 62, frete grátis. (Valores de exemplo.)
+- **Virada (18-24s):** Compare só o preço final.
+- **CTA (24-30s):** Salva pra próxima compra. Comenta CANAL.
+
+**Legenda Instagram**
+
+> Esse "50% OFF" pode sair mais caro 👀
+>
+> A conta que importa: produto + frete − cupom.
+>
+> 📌 Salva pra próxima compra.
+> 💬 Comenta CANAL que eu te mando o link do canal grátis de achadinhos. Também está na bio.
+>
+> Valores do vídeo são exemplos. Publicidade: o canal contém links de afiliado, posso receber comissão, sem custo extra pra você.
+>
+> #achadinhos #comprasonline #economizar #dicasdecompras #ofertas
+
+**Legenda Facebook:** igual, trocando a linha 💬 por: `👉 Canal grátis de achadinhos: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H`
+
+## 4. Prova social: faltam os seus números
+
+Este prompt parte de um resultado real. Preencha só com o que você consegue mostrar em print:
+
+1. [X] pessoas já entraram no canal.
+2. [X] achadinhos garimpados esta semana.
+3. "[frase real de um seguidor]" 🧡
+4. De R$ [X] por R$ [Y]. Print na tela.
+5. O achadinho mais clicado da semana: [produto].
+
+## 5. Carrossel para salvar: `posts/carrossel-1.jpg` a `carrossel-7.jpg`
+
+1. Compare o preço final: produto + frete − cupom.
+2. Leia as avaliações de 3 estrelas.
+3. Anote o preço hoje e confira antes da próxima promoção.
+4. Compra online: 7 dias pra desistir após receber (CDC, art. 49).
+5. Nunca pague fora do app.
+
+**Legenda Instagram**
+
+> 5 checagens antes de clicar em comprar 🛒
+>
+> A número 4 está na lei: em compra online, você tem 7 dias pra desistir, contados do recebimento (art. 49 do CDC).
+>
+> 📌 Salva e abre na próxima compra.
+> 💬 Qual delas você nunca fez? Me conta o número.
+>
+> Quer os achadinhos? Comenta CANAL ou toca no link da bio.
+> Publicidade: o canal contém links de afiliado, posso receber comissão, sem custo extra pra você.
+>
+> #achadinhos #comprasonline #dicasdecompras #direitodoconsumidor #economizar
+
+**Legenda Facebook:** igual, trocando a linha "Quer os achadinhos?" por: `👉 Canal grátis de achadinhos: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H`
+
+## 6. Reaproveitamento do carrossel
+
+- **Reel de 7 segundos:** `posts/reel-7s.mp4`. Legenda: "3 checagens em 7 segundos. Salva 📌 #achadinhos #comprasonline"
+- **Carrossel:** o do item 5.
+- **Post estático:** `posts/post-estatico.jpg`. Legenda: "Qual foi o frete mais absurdo que você já viu? Conta aqui 👇 #achadinhos #comprasonline"
+
+## 7. 10 CTAs
+
+1. Qual das 5 você nunca fez? Comenta o número.
+2. Salva agora. Você vai esquecer na hora de pagar.
+3. Comenta CANAL e recebe o link.
+4. Qual foi o pior frete que já te cobraram?
+5. Loja A ou loja B? Responde antes de ver o preço.
+6. Marca quem compra sem olhar o frete.
+7. O que está parado no seu carrinho agora?
+8. Salva e testa na próxima compra.
+9. Comenta o produto que eu garimpo pra você.
+10. Já se arrependeu de uma compra? Conta qual.
+
+## Ordem sugerida
+
+1. Carrossel. 2. Reel de 30s. 3. Post estático. 4. Reel de 7s. Um por dia.
+
+Para gerar as artes de novo: `bash gerador/gerar.sh`
