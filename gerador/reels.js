@@ -17,9 +17,9 @@ const html=`<meta charset=utf8><link rel=stylesheet href=base.css><style>body{wi
 h1{font-size:128px;line-height:1.03;font-weight:870;letter-spacing:-5px;text-wrap:balance}h2{font-size:66px;line-height:1.2;font-weight:700;text-wrap:balance}
 .k{font-size:32px;font-weight:800;letter-spacing:4px;color:#ffb37a}.btn{background:#ff7a1a;color:#120b07;font-size:60px;font-weight:850;padding:32px 50px;border-radius:22px}.a{font-size:30px;font-weight:600;color:#ffb37a}
 #bar{position:absolute;top:0;left:0;height:14px;background:#ff7a1a}</style><div id=bar></div><div class=logo>For<i>Sale</i><small>ACHADINHOS</small></div>${S.map(s=>`<section>${s[2]}</section>`).join('')}`;
-fs.writeFileSync(__dirname+'/_r.html',html);await p.goto('file://'+__dirname+'/_r.html');await p.evaluate(()=>document.fonts.ready);
+fs.writeFileSync(__dirname+'/_r'+k+'.html',html);await p.goto('file://'+__dirname+'/_r'+k+'.html');await p.evaluate(()=>document.fonts.ready);
 for(let f=0;f<D*F;f++){await p.evaluate(({t,S,D})=>{document.getElementById('bar').style.width=t/D*100+'%';
 document.querySelectorAll('section').forEach((s,i)=>{const [a,e]=S[i];s.style.visibility=t>=a&&t<e?'visible':'hidden';
 [...s.children].forEach((c,j)=>{const x=(i==0&&j==0)?1:Math.min(1,Math.max(0,(t-a-j*.55)/.3)),y=1-(1-x)**3;c.style.opacity=y;c.style.transform=`translateY(${(1-y)*60}px)`})})},{t:f/F,S:S.map(s=>[s[0],s[1]]),D});
 await p.screenshot({path:`${dir}/${String(f).padStart(4,'0')}.jpg`,type:'jpeg',quality:94})}
-await b.close();fs.unlinkSync(__dirname+'/_r.html')})()
+await b.close();fs.unlinkSync(__dirname+'/_r'+k+'.html')})()
