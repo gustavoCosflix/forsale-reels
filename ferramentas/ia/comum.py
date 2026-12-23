@@ -10,6 +10,9 @@ def cena(c):
     if os.path.exists(P+'/prompts.json'):
         q=json.load(open(P+'/prompts.json'))
         for t in ts: t['prompt']=q.get(t['id'],t['prompt'])
+    for t in ts: # o modelo tende a arregalar os olhos do Abacaxão: pede o contrário, menos em surpresa dele
+        p=t['prompt'].lower()
+        if 'orange' in p and 'half-lidded' not in p and not (t.get('fala') is None and 'surpris' in p): t['prompt']+=" The tall orange brother has relaxed half-lidded eyes, his eyelids stay the same size, same face as the first frame."
     return ts,N
 def sementes(ts,arq=P+'/sementes.json'):
     """troca a semente de trechos refeitos: {"cena01_t2":7}"""
