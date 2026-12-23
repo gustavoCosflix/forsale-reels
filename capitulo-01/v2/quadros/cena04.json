@@ -1,0 +1,45 @@
+{
+ "cena": "cena04",
+ "trechos": [
+  {
+   "id": "cena04_t1",
+   "img": "quadros/cena04_t1.png",
+   "inicio": 0.0,
+   "fim": 2.1,
+   "fala": "c04_f01",
+   "prompt": "3D animated film. The short yellow pineapple brother talks like a cheerful host, his mouth opening wide and closing again and again while speaking, swinging his open arms wide. The tall brother smiles and nods, mouth closed. The banner stays still. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena04_t2",
+   "img": "quadros/cena04_t2.png",
+   "inicio": 2.1,
+   "fim": 5.33,
+   "fala": "c04_f02",
+   "prompt": "3D animated film. The tall orange pineapple brother talks warmly, his mouth opening wide and closing again and again while speaking, patting the shoulder of his little brother and shaking his raised fist. The short brother smiles and nods, mouth closed. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena04_t3",
+   "img": "quadros/cena04_t3.png",
+   "inicio": 5.33,
+   "fim": 7.4,
+   "fala": "c04_f03",
+   "prompt": "3D animated film. The short yellow pineapple brother talks slyly, his mouth opening wide and closing again and again while speaking, waving his open hand to the left to invite his brother, tilting his head, one eyebrow going up. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena04_t4",
+   "img": "quadros/cena04_t4.png",
+   "inicio": 7.4,
+   "fim": 10.78,
+   "fala": "c04_f04",
+   "prompt": "3D animated film. The tall orange pineapple brother pulls hard on the steel bar with both hands, arms and shoulders trembling, and talks in shock, his mouth opening wide and closing again and again while speaking, shaking his head. The heavy barbell does not leave the ground. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena04_t5",
+   "img": "quadros/cena04_t5.png",
+   "inicio": 10.78,
+   "fim": 13.4583,
+   "fala": "c04_f05",
+   "prompt": "3D animated film. The short yellow pineapple brother talks and shows off, his mouth opening wide and closing again and again while speaking, then easily raises the barbell with both hands from his belly to high above his head, smiling. The barbell keeps its shape. Static camera. Natural soft light and colors."
+  }
+ ]
+}
