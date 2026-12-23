@@ -109,3 +109,35 @@ Este prompt parte de um resultado real. Preencha só com o que você consegue mo
 Para gerar as artes de novo: `bash gerador/gerar.sh`
 
 Reels ilustrados: `bash gerador/reel.sh checagens` ou `bash gerador/reel.sh desconto` (saem em `posts/`, um para cada rede)
+
+## Reel "3 achadinhos" nº 1
+
+Vídeos: `posts/reel-achadinhos1-ig.mp4` e `posts/reel-achadinhos1-fb.mp4`
+
+Produtos: kit de ferramentas https://s.shopee.com.br/50baiDxqIq · drone S101 Max https://s.shopee.com.br/1gL8k6AX40 · parafusadeira Wap 12V https://s.shopee.com.br/30qWKY5SMO
+
+**Legenda Instagram**
+
+> Publicidade · links de afiliado
+> Você não precisa desses 3. Mas vai querer 👀
+>
+> 1️⃣ Kit de ferramentas na maleta
+> 2️⃣ Drone S101 Max
+> 3️⃣ Parafusadeira Wap 12V
+>
+> 💬 Qual você levaria: 1, 2 ou 3?
+> 📲 Preço atualizado e link no canal grátis do WhatsApp. Comenta CANAL ou toca no link da bio.
+> 🧡 Segue @forsa_le26 pra ver os próximos 3.
+>
+> Posso receber comissão, sem custo extra pra você. Preço e estoque mudam: confira o anúncio e as avaliações antes de comprar.
+>
+> #achadinhos #ferramentas #drone #parafusadeira #achadinhosshopee
+
+**Legenda Facebook:** igual, trocando a linha 📲 pelos três links:
+
+> 1️⃣ Kit de ferramentas: https://s.shopee.com.br/50baiDxqIq
+> 2️⃣ Drone S101 Max: https://s.shopee.com.br/1gL8k6AX40
+> 3️⃣ Parafusadeira Wap: https://s.shopee.com.br/30qWKY5SMO
+> 📲 Canal grátis: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+>
+> E a linha 🧡 por: "🧡 Segue a página pra ver os próximos 3."
