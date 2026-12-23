@@ -1,0 +1,53 @@
+{
+ "cena": "cena02",
+ "trechos": [
+  {
+   "id": "cena02_t1",
+   "img": "quadros/cena02_t1.png",
+   "inicio": 0.0,
+   "fim": 2.83,
+   "fala": "c02_f01",
+   "prompt": "3D animated film. The tall orange pineapple brother talks cheerfully, his mouth opening wide and closing again and again while speaking, waving his open hand in a big gesture toward the barbell and nodding. The short brother looks up at him, blinks and raises his eyebrows, mouth closed. The barbell stays still. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena02_t2",
+   "img": "quadros/cena02_t2.png",
+   "inicio": 2.83,
+   "fim": 5.4,
+   "fala": "c02_f02",
+   "prompt": "3D animated film. The short yellow pineapple brother talks, surprised and confused, his mouth opening wide and closing again and again while speaking, moving both open hands up and down in a big shrug, tilting his head, eyebrows going up. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena02_t3",
+   "img": "quadros/cena02_t3.png",
+   "inicio": 5.4,
+   "fim": 7.4,
+   "fala": "c02_f03",
+   "prompt": "3D animated film. The tall orange pineapple brother talks tenderly, his mouth opening wide and closing again and again while speaking, patting the shoulder of his little brother several times. The short brother looks up, smiles and nods, mouth closed. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena02_t4",
+   "img": "quadros/cena02_t4.png",
+   "inicio": 7.4,
+   "fim": 10.15,
+   "fala": "c02_f04",
+   "prompt": "3D animated film. The short yellow pineapple brother talks sweetly and begs, his mouth opening wide and closing again and again while speaking, shaking his clasped hands up and down, leaning toward his brother. The tall brother listens, raises his eyebrows and tilts his head, mouth closed. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena02_t5",
+   "img": "quadros/cena02_t5.png",
+   "inicio": 10.15,
+   "fim": 12.25,
+   "fala": "c02_f05",
+   "prompt": "3D animated film. The tall orange pineapple brother talks with a confident smile, his mouth opening wide and closing again and again while speaking, nodding, then reaches down with both hands and grabs the steel bar of the barbell. The barbell stays on the floor. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena02_t6",
+   "img": "quadros/cena02_t6.png",
+   "inicio": 12.25,
+   "fim": 13.625,
+   "fala": null,
+   "prompt": "3D animated film. The tall orange pineapple brother pushes the barbell up above his head and holds it, arms strong, proud smile. The short brother watches with a sly smile and nods. The barbell keeps its shape. Static camera. Natural soft light and colors."
+  }
+ ]
+}

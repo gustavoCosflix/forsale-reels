@@ -7,6 +7,9 @@ def cena(c):
         t['a']=0 if i==0 else round(t['inicio']*FPS); t['b']=N if i==len(ts)-1 else round(ts[i+1]['inicio']*FPS)
         n=t['b']-t['a']; t['n']=n; t['F']=-(-(n-1)//4)*4+1; t['img']=os.path.join(V2,t['img'])
         t['lat']=f"{P}/{t['id']}_s{t.get('seed',1)}.pt"; t['cru']=f"{P}/{t['id']}_s{t.get('seed',1)}.npy"
+    if os.path.exists(P+'/prompts.json'):
+        q=json.load(open(P+'/prompts.json'))
+        for t in ts: t['prompt']=q.get(t['id'],t['prompt'])
     return ts,N
 def sementes(ts,arq=P+'/sementes.json'):
     """troca a semente de trechos refeitos: {"cena01_t2":7}"""
