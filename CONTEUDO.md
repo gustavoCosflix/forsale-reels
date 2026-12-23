@@ -166,3 +166,30 @@ Vídeos: `posts/reel-cilada1-ig.mp4` e `posts/reel-cilada1-fb.mp4`. Dados do an�
 
 > 🧡 O resultado sai amanhã. Segue a página pra ver.
 > 👉 Canal grátis de achadinhos no WhatsApp: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+
+## Reel "Eu comprei este drone" (vídeo real do dono)
+
+Vídeos: `posts/reel-meudrone-ig.mp4` e `posts/reel-meudrone-fb.mp4`. Falta confirmar modelo, preço e link.
+
+**Legenda Instagram**
+
+> Publicidade
+> Eu comprei este drone. E recomendo 🚁
+>
+> ✔ Dobra e cabe na bolsa
+> ✔ Controle com tela
+> ✔ 2 baterias
+>
+> Na minha opinião, ótimo custo-benefício.
+>
+> 💬 Quer o link? Comenta DRONE.
+> 🧡 Segue @forsa_le26 pra ver os próximos achadinhos.
+>
+> Posso receber comissão por links de afiliado, sem custo extra pra você.
+>
+> #drone #achadinhos #custobeneficio #comprasonline #valeapena
+
+**Legenda Facebook:** igual, trocando a linha 🧡 por:
+
+> 👉 Canal grátis de achadinhos no WhatsApp: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+> 🧡 Segue a página pra ver os próximos.
