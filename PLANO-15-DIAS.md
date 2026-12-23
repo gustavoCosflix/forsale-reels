@@ -124,6 +124,27 @@ D = descoberta. C = conexão.
 | 14 (05/01) | Reel (D) | Golpe do Pix | Caiu no golpe do Pix? Corre pro app do banco. |
 | 15 (06/01) | Stories com bastidores (C) | Garimpo da semana | Olha o que eu quase indiquei e desisti. |
 
+## Ajuste de 23/12: primeiro, seguidores
+
+Stories e enquetes só voltam com cerca de 100 seguidores. Até lá, 1 Reel por dia no Instagram e no Facebook, metade com produto real, e CTA de seguir.
+
+**Reel de presentes (vídeo ainda não gerado):** `bash gerador/reel.sh presentes`
+
+Legenda Instagram:
+
+> Esqueceu o presente? Ainda dá tempo 🎁
+>
+> 5 ideias sem esperar entrega. A 5 não custa quase nada.
+>
+> 📲 Manda pra quem deixou tudo pra última hora.
+> 🧡 Segue @forsa_le26 pra mais dicas e achadinhos.
+>
+> Confira prazos, estoque e horário de cada loja antes de comprar.
+>
+> #presentedenatal #natal2026 #ideiasdepresente #achadinhos #amigosecreto
+
+Legenda Facebook: igual, trocando a linha 🧡 por "🧡 Segue a página pra mais dicas e achadinhos."
+
 ## O que medir no dia 15
 
 - **Alcance de não seguidores:** mostra quais ganchos furam a bolha.

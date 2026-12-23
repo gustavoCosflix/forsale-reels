@@ -33,7 +33,7 @@ function draw(t){let i=0;while(i<6&&t>=C[i+1]-1e-6)i++;const s=S[i],u=t-C[i],$=x
  const big=i==0?`font-size:${s.fs||116}px;top:440px;width:900px;`:i==6?'top:480px;font-size:128px;':'';
  H+=`<h1 style="${big}${st(e(.08,.35))}">${s.h}</h1>`;
  if(s.last){H+=`<p style="top:930px;font-size:58px;${st(e(.3,.35))}">${s.p}</p>`;const k=back((u-B)/.35),pul=1+.035*Math.max(0,Math.sin((u/B)*Math.PI*2))*(u>2*B);
-  H+=`<div class=btn style="top:1150px;transform-origin:left;transform:scale(${Math.max(0,k*pul)})">${fb?'Link na legenda':'Comenta CANAL'}</div><div class=ad style="top:1360px">Publicidade: o canal tem links de afiliado</div>`}
+  H+=`<div class=btn style="top:1150px;transform-origin:left;transform:scale(${Math.max(0,k*pul)})">${(s.btn||['Comenta CANAL','Link na legenda'])[+fb]}</div>${s.btn?'':'<div class=ad style="top:1360px">Publicidade: o canal tem links de afiliado</div>'}`}
  else H+=`<svg width=846 height=430 style="${i==0?'top:930px;':''}opacity:${e(.25,.35)}">${s.a(u)}</svg><p style="${st(e(.35,.35))}">${s.p}</p>`;
  $('root').innerHTML='<section>'+H+'</section>';
  $('glow').style.left=(-420+t/D*360)+'px';$('alert').style.opacity=s.red?1:0;
