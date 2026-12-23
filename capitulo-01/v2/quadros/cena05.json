@@ -1,0 +1,45 @@
+{
+ "cena": "cena05",
+ "trechos": [
+  {
+   "id": "cena05_t1",
+   "img": "quadros/cena05_t1.png",
+   "inicio": 0.0,
+   "fim": 2.7,
+   "fala": "c05_f01",
+   "prompt": "3D animated film. The short yellow pineapple brother celebrates and shouts with joy, his mouth opening wide and closing again and again while speaking, pumping the barbell up and down above his head, jumping lightly, big smile. The barbell keeps its shape. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena05_t2",
+   "img": "quadros/cena05_t2.png",
+   "inicio": 2.7,
+   "fim": 6.07,
+   "fala": "c05_f02",
+   "prompt": "3D animated film. The tall orange pineapple brother talks, hurt and angry, his mouth opening wide and closing again and again while speaking, shaking his pointing finger at the empty can, then looking to the right and shaking his head. The can stays still. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena05_t3",
+   "img": "quadros/cena05_t3.png",
+   "inicio": 6.07,
+   "fim": 8.4,
+   "fala": "c05_f03",
+   "prompt": "3D animated film. The short yellow pineapple brother talks to the camera with an arrogant grin, his mouth opening wide and closing again and again while speaking, flexing both thin arms up and down, wiggling his eyebrows. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena05_t4",
+   "img": "quadros/cena05_t4.png",
+   "inicio": 8.4,
+   "fim": 11.75,
+   "fala": "c05_f04",
+   "prompt": "3D animated film. The tall orange pineapple brother talks calmly with crossed arms, his mouth opening wide and closing again and again while speaking, nodding slowly, tilting his head, one eyebrow going up, then a small knowing smile. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena05_t5",
+   "img": "quadros/cena05_t5.png",
+   "inicio": 11.75,
+   "fim": 14.7083,
+   "fala": "c05_f05",
+   "prompt": "3D animated film. The short yellow pineapple brother asks a terrified question, his mouth opening wide and closing again and again while speaking, hands shaking beside his face, looking left and right, then freezes with wide eyes and open mouth. Static camera. Natural soft light and colors."
+  }
+ ]
+}

@@ -1,380 +1,352 @@
-# Prompts do capítulo 1: O Mais Forte do Morro
+# Prompts do capítulo 1: O Mais Forte do Morro (visual novo)
 
-Use este arquivo para recriar as cenas num gerador de vídeo por IA (Veo, Kling e similares). A parte visual está em inglês, que esses geradores costumam entender bem. As falas estão em português do Brasil e não devem ser traduzidas.
-
-São 12 trechos curtos, todos com menos de 10 segundos. Cada prompt já vem completo: copie o bloco inteiro.
+Cada trecho tem uma imagem pronta em `../v2/quadros/`, no visual aprovado. Use essa imagem como quadro inicial num gerador de imagem para vídeo e cole o prompt do trecho. Os prompts estão em inglês, que esses geradores costumam entender bem.
 
 ## Como usar
 
-1. **Envie as imagens de referência.** Elas já estão recortadas, com um boneco por imagem e sem texto, na pasta `referencias/`: `abacaxao_frente.png`, `abacaxao_lado.png`, `caxinho_frente.png` e `caxinho_lado.png`.
-2. **Envie as imagens junto com o prompt**, se a ferramenta aceitar imagem de referência. Use as mesmas em todos os trechos. Se couber mais uma, envie o cenário indicado na cena.
-3. **Se a ferramenta só aceitar uma imagem inicial**, monte antes uma imagem parada com os dois irmãos no cenário e use essa imagem como começo do vídeo.
-4. **Escolha o formato 9:16 (vertical)** e uma duração igual ou maior que a do trecho. Corte a sobra na edição.
-5. **Para continuar uma cena**, use o último quadro do trecho anterior como imagem inicial do próximo, se a ferramenta permitir. No trecho C da cena 5 não faça isso, porque ele começa com um corte para o rosto do Caxinho.
-6. **Cole o prompt negativo** no campo próprio. Se esse campo não existir, cole no fim do prompt, depois da palavra `Avoid:`.
-7. **Confira antes de aceitar:** mesma roupa, mesma altura, coroa de folhas certa, número 2 na camiseta, e a boca de quem está falando. Se errar, gere de novo. Mude uma coisa por vez.
+1. Envie a imagem do trecho como **quadro inicial** (first frame). Ela já define personagens, roupa, cenário e luz, por isso o prompt só descreve o movimento.
+2. Escolha **9:16** e uma duração igual ou maior que a do trecho. Corte a sobra na edição.
+3. Gere **sem fala** e coloque na edição o áudio pronto da cena: `../audio/cenaNN_mix.wav`. Os tempos de cada trecho são os da cena.
+4. Cole o prompt negativo no campo próprio. Se ele não existir, cole no fim do prompt, depois de `Avoid:`.
+5. Confira antes de aceitar: dois braços por personagem, número 2 na camiseta, halter com uma lata em cada ponta e boca mexendo só em quem fala.
 
-**Se a voz sair ruim ou mudar entre os trechos:** gere sem fala e use os áudios prontos de `../audio/` na edição. O movimento da boca pode não bater com o áudio.
-
-**Se a faixa do torneio sair com letras erradas:** peça a faixa em branco (`blank banner, no text`) e escreva "TORNEIO DO MAIS FORTE" na edição.
-
-O resultado muda a cada geração e não vai ficar idêntico às imagens deste projeto.
-
-## Prompt negativo (serve para todos os trechos)
+## Prompt negativo
 
 ```text
-subtitles, captions, watermark, logo, brand names, extra text, misspelled text, extra characters, duplicated character, crowd, human head, human hair, extra fingers, extra arms, deformed hands, missing leaf crown, changing clothes, changing body size, both brothers the same height, weapons, blood, flat 2D cartoon, plastic toy look, low resolution, flicker, warped face, shaky camera, English speech, wrong character speaking
+extra arms, extra hands, extra fingers, deformed hands, extra characters, changing clothes, changing colors, subtitles, captions, speech bubbles, watermark, logo, misspelled text, melting objects, bent barbell, flicker, warped face, shaky camera, both characters speaking
 ```
 
-## Descrições fixas
+## Referências dos personagens
 
-Estes blocos já estão dentro de cada prompt. Se for criar uma cena nova, copie daqui sem mudar as palavras: é isso que ajuda a manter os personagens iguais.
-
-### Estilo
-```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
-```
-
-### Abacaxão
-```text
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
-```
-
-### Caxinho
-```text
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
-```
-
-### Laje (cenas 1, 2 e 3)
-```text
-A concrete rooftop terrace with an improvised gym in a Brazilian hillside neighborhood. Large blue plastic water tank on orange bricks on the left, low exposed-brick wall with peeling plaster behind, potted plants, wooden crate, coiled green hose, wooden weight bench and a rusty rack holding a barbell with blue-and-cream cans on the right. On the cracked concrete floor, a homemade barbell: a steel bar with a cement-filled can at each end, one painted red and cream, the other yellow and cream. Clothesline with colorful laundry, utility pole with tangled wires, stacked brick and painted houses climbing the hill, a long stairway, distant sea and hills.
-```
-Luz de dia (cena 1): `Bright late-afternoon-style warm daylight, pale blue sky, low sun, long soft shadows.`
-
-Luz de entardecer (cenas 2 e 3): `Golden sunset light, orange hazy sky, deep warm shadows, a few lit windows on the hill.`
-
-### Rua do torneio (cenas 4 e 5)
-```text
-A narrow cobblestone street in a Brazilian hillside neighborhood. A long, worn concrete stairway climbs in the center background. Left: a low wall with colorful abstract graffiti, exposed brick, a big banana-like plant and a rusty green barrel. Right: a brick house with peeling plaster, a barred window, a drainpipe and terracotta potted plants. Overhead wires and hanging laundry. A cream cloth banner with red stripes hangs across the top and reads exactly "TORNEIO DO MAIS FORTE". Two identical homemade barbells lie on the cobblestones, one in front of each brother; each is a steel bar with one red-and-cream can and one yellow-and-cream can.
-```
-Luz: `Warm sunny daylight, crisp shadows of leaves and wires on the stairs, warm bounce light from the walls.`
+- Laje: `../v2/visual_aprovado_laje.png` (imagem aprovada).
+- Rua: `../v2/quadros/cena04_t1.png`.
 
 ## Cena 1: O desafio
 
-Duração total: 13,2 s. Imagem do cenário: `../cenarios/laje_dia.png`
+Duração: 13,2 s. Áudio: `../audio/cena01_mix.wav`
 
-### Cena 1, trecho A (cerca de 4,8 s)
+### Trecho 1 (0.00 a 2.05 s)
+
+Quadro inicial: `../v2/quadros/cena01_t1.png`
+
+Fala: **Caxinho**, "Amanhã eu acabo com você, meu irmão!"
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
-
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
-
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
-
-LOCATION: A concrete rooftop terrace with an improvised gym in a Brazilian hillside neighborhood. Large blue plastic water tank on orange bricks on the left, low exposed-brick wall with peeling plaster behind, potted plants, wooden crate, coiled green hose, wooden weight bench and a rusty rack holding a barbell with blue-and-cream cans on the right. On the cracked concrete floor, a homemade barbell: a steel bar with a cement-filled can at each end, one painted red and cream, the other yellow and cream. Clothesline with colorful laundry, utility pole with tangled wires, stacked brick and painted houses climbing the hill, a long stairway, distant sea and hills.
-
-LIGHT: Bright late-afternoon-style warm daylight, pale blue sky, low sun, long soft shadows.
-
-CAMERA: Locked-off camera at chest height, full-body wide shot, both brothers visible from crown to feet, background slightly out of focus. Abacaxão stands on the left, Caxinho on the right.
-
-ACTION: The brothers face each other with the barbell on the floor between them. Caxinho points up at his brother, leaning in to challenge him. Abacaxão smiles, crosses his big arms and tilts his head, amused, glancing down at the barbell.
-
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Caxinho (higher, raspy, cheeky young male voice, angry): "Amanhã eu acabo com você, meu irmão!"
-- Abacaxão (deep, warm adult male voice, cheerful): "Você, Caxinho? Nem levanta esse peso!"
-
-SOUND: light wind and distant neighborhood ambience. No narration, no on-screen subtitles.
+3D animated film. The short yellow pineapple brother in the red t-shirt speaks angrily, mouth opening and closing while speaking, shaking his pointing finger. The tall orange brother stays with crossed arms, blinks and smirks, mouth closed. Static camera. Natural soft light and colors.
 ```
 
-### Cena 1, trecho B (cerca de 4,1 s)
+### Trecho 2 (2.05 a 3.40 s)
+
+Quadro inicial: `../v2/quadros/cena01_t2.png`
+
+Fala: **Abacaxão**, "Você, Caxinho? Nem levanta esse peso!" (parte da fala)
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
-
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
-
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
-
-LOCATION: A concrete rooftop terrace with an improvised gym in a Brazilian hillside neighborhood. Large blue plastic water tank on orange bricks on the left, low exposed-brick wall with peeling plaster behind, potted plants, wooden crate, coiled green hose, wooden weight bench and a rusty rack holding a barbell with blue-and-cream cans on the right. On the cracked concrete floor, a homemade barbell: a steel bar with a cement-filled can at each end, one painted red and cream, the other yellow and cream. Clothesline with colorful laundry, utility pole with tangled wires, stacked brick and painted houses climbing the hill, a long stairway, distant sea and hills.
-
-LIGHT: Bright late-afternoon-style warm daylight, pale blue sky, low sun, long soft shadows.
-
-CAMERA: Locked-off camera at chest height, full-body wide shot, both brothers visible from crown to feet, background slightly out of focus. Abacaxão stands on the left, Caxinho on the right.
-
-ACTION: Caxinho says the first sentence, bends down, grabs the barbell and strains, his thin arms shaking. The barbell barely leaves the floor. He drops it, loses his balance and falls sitting on the floor. Sitting, he says the second sentence with a pained, comic face. Abacaxão looks surprised and worried.
-
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Caxinho (higher, raspy, cheeky young male voice, surprised): "Levanto sim! Ai, minhas costas!"
-
-SOUND: metal scraping, a soft thud and a metal clank. No narration, no on-screen subtitles.
+3D animated film. The tall orange pineapple brother talks and chuckles, mouth opening and closing while speaking, head tilting slightly, shoulders moving with the laugh, blinking. Static camera. Natural soft light and colors.
 ```
 
-### Cena 1, trecho C (cerca de 4,3 s)
+### Trecho 3 (3.40 a 4.79 s)
+
+Quadro inicial: `../v2/quadros/cena01_t3.png`
+
+Fala: **Abacaxão**, "Você, Caxinho? Nem levanta esse peso!" (parte da fala)
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
+3D animated film. The tall orange pineapple brother talks with a teasing smile, mouth opening and closing while speaking, moving his pointing hand. The short brother frowns and looks at the barbell, mouth closed. The barbell stays still. Static camera. Natural soft light and colors.
+```
 
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
+### Trecho 4 (4.79 a 5.73 s)
 
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
+Quadro inicial: `../v2/quadros/cena01_t4.png`
 
-LOCATION: A concrete rooftop terrace with an improvised gym in a Brazilian hillside neighborhood. Large blue plastic water tank on orange bricks on the left, low exposed-brick wall with peeling plaster behind, potted plants, wooden crate, coiled green hose, wooden weight bench and a rusty rack holding a barbell with blue-and-cream cans on the right. On the cracked concrete floor, a homemade barbell: a steel bar with a cement-filled can at each end, one painted red and cream, the other yellow and cream. Clothesline with colorful laundry, utility pole with tangled wires, stacked brick and painted houses climbing the hill, a long stairway, distant sea and hills.
+Fala: **Caxinho**, "Levanto sim! Ai, minhas costas!" (parte da fala)
 
-LIGHT: Bright late-afternoon-style warm daylight, pale blue sky, low sun, long soft shadows.
+```text
+3D animated film. The short yellow pineapple brother squats behind the barbell and speaks defiantly, mouth opening and closing while speaking, eyebrows moving, shoulders tensing. The barbell stays still. Static camera. Natural soft light and colors.
+```
 
-CAMERA: Locked-off camera at chest height, full-body wide shot, both brothers visible from crown to feet, background slightly out of focus. Abacaxão stands on the left, Caxinho on the right.
+### Trecho 5 (5.73 a 6.45 s)
 
-ACTION: Caxinho starts sitting on the floor. Abacaxão steps closer, puts a hand on his shoulder and helps him stand up. Back on his feet, Caxinho frowns and flexes a tiny biceps with great pride. Abacaxão crosses his arms and smiles with affection.
+Quadro inicial: `../v2/quadros/cena01_t5.png`
 
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Abacaxão (deep, warm adult male voice, cheerful): "Calma, eu te ajudo, irmão."
-- Caxinho (higher, raspy, cheeky young male voice, angry): "Eu ainda vou ser o mais forte!"
+Sem fala.
 
-SOUND: two footsteps. No narration, no on-screen subtitles.
+```text
+3D animated film. The short yellow pineapple brother pulls hard on the steel bar with both hands, arms trembling, teeth clenched, but the heavy barbell does not leave the floor. The tall orange brother watches with crossed arms, blinking. Static camera. Natural soft light and colors.
+```
+
+### Trecho 6 (6.45 a 8.20 s)
+
+Quadro inicial: `../v2/quadros/cena01_t6.png`
+
+Fala: **Caxinho**, "Levanto sim! Ai, minhas costas!" (parte da fala)
+
+```text
+3D animated film. The short yellow pineapple brother sits on the floor crying out in pain, mouth opening and closing while speaking, rubbing his lower back, shoulders rocking slightly. The barbell stays still. Static camera. Natural soft light and colors.
+```
+
+### Trecho 7 (8.20 a 9.42 s)
+
+Quadro inicial: `../v2/quadros/cena01_t7.png`
+
+Fala: **Abacaxão**, "Calma, eu te ajudo, irmão." (parte da fala)
+
+```text
+3D animated film. The tall orange pineapple brother leans down a little and talks kindly, mouth opening and closing while speaking, extending his open hand. The short brother sitting on the floor looks up and blinks, mouth closed. Static camera. Natural soft light and colors.
+```
+
+### Trecho 8 (9.42 a 10.93 s)
+
+Quadro inicial: `../v2/quadros/cena01_t8.png`
+
+Fala: **Abacaxão**, "Calma, eu te ajudo, irmão." (parte da fala)
+
+```text
+3D animated film. The tall orange pineapple brother talks warmly, mouth opening and closing while speaking, gently patting the shoulder of his little brother. The short brother looks up, sulky, blinking, mouth closed. Static camera. Natural soft light and colors.
+```
+
+### Trecho 9 (10.93 a 13.21 s)
+
+Quadro inicial: `../v2/quadros/cena01_t9.png`
+
+Fala: **Caxinho**, "Eu ainda vou ser o mais forte!"
+
+```text
+3D animated film. The short yellow pineapple brother shouts proudly at the camera, mouth opening and closing while speaking, flexing both thin arms, fists shaking slightly, then holds the pose with a determined face. Static camera. Natural soft light and colors.
 ```
 
 ## Cena 2: O treino
 
-Duração total: 13,6 s. Imagem do cenário: `../cenarios/laje_entardecer.png`
+Duração: 13,6 s. Áudio: `../audio/cena02_mix.wav`
 
-### Cena 2, trecho A (cerca de 7,4 s)
+### Trecho 1 (0.00 a 2.83 s)
+
+Quadro inicial: `../v2/quadros/cena02_t1.png`
+
+Fala: **Abacaxão**, "Amanhã tem o torneio. Vou te treinar!"
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
-
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
-
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
-
-LOCATION: A concrete rooftop terrace with an improvised gym in a Brazilian hillside neighborhood. Large blue plastic water tank on orange bricks on the left, low exposed-brick wall with peeling plaster behind, potted plants, wooden crate, coiled green hose, wooden weight bench and a rusty rack holding a barbell with blue-and-cream cans on the right. On the cracked concrete floor, a homemade barbell: a steel bar with a cement-filled can at each end, one painted red and cream, the other yellow and cream. Clothesline with colorful laundry, utility pole with tangled wires, stacked brick and painted houses climbing the hill, a long stairway, distant sea and hills.
-
-LIGHT: Golden sunset light, orange hazy sky, deep warm shadows, a few lit windows on the hill.
-
-CAMERA: Locked-off camera at chest height, full-body wide shot, both brothers visible from crown to feet, background slightly out of focus. Abacaxão stands on the left, Caxinho on the right.
-
-ACTION: Abacaxão talks with open, friendly hand gestures. Caxinho is surprised and gestures back with a questioning look. Abacaxão takes one step closer and rests a hand on his brother's shoulder in a protective way.
-
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Abacaxão (deep, warm adult male voice, cheerful): "Amanhã tem o torneio. Vou te treinar!"
-- Caxinho (higher, raspy, cheeky young male voice, surprised): "Mas você também compete. Por que me ajuda?"
-- Abacaxão (deep, warm adult male voice, cheerful): "Porque eu sempre cuido de você."
-
-SOUND: light wind and distant neighborhood ambience. No narration, no on-screen subtitles.
+3D animated film. The tall orange pineapple brother talks cheerfully, his mouth opening wide and closing again and again while speaking, waving his open hand in a big gesture toward the barbell and nodding. The short brother looks up at him, blinks and raises his eyebrows, mouth closed. The barbell stays still. Static camera. Natural soft light and colors.
 ```
 
-### Cena 2, trecho B (cerca de 6,2 s)
+### Trecho 2 (2.83 a 5.40 s)
+
+Quadro inicial: `../v2/quadros/cena02_t2.png`
+
+Fala: **Caxinho**, "Mas você também compete. Por que me ajuda?"
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
+3D animated film. The short yellow pineapple brother talks, surprised and confused, his mouth opening wide and closing again and again while speaking, moving both open hands up and down in a big shrug, tilting his head, eyebrows going up. Static camera. Natural soft light and colors.
+```
 
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
+### Trecho 3 (5.40 a 7.40 s)
 
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
+Quadro inicial: `../v2/quadros/cena02_t3.png`
 
-LOCATION: A concrete rooftop terrace with an improvised gym in a Brazilian hillside neighborhood. Large blue plastic water tank on orange bricks on the left, low exposed-brick wall with peeling plaster behind, potted plants, wooden crate, coiled green hose, wooden weight bench and a rusty rack holding a barbell with blue-and-cream cans on the right. On the cracked concrete floor, a homemade barbell: a steel bar with a cement-filled can at each end, one painted red and cream, the other yellow and cream. Clothesline with colorful laundry, utility pole with tangled wires, stacked brick and painted houses climbing the hill, a long stairway, distant sea and hills.
+Fala: **Abacaxão**, "Porque eu sempre cuido de você."
 
-LIGHT: Golden sunset light, orange hazy sky, deep warm shadows, a few lit windows on the hill.
+```text
+3D animated film. The tall orange pineapple brother talks tenderly, his mouth opening wide and closing again and again while speaking, patting the shoulder of his little brother several times. The short brother looks up, smiles and nods, mouth closed. Static camera. Natural soft light and colors.
+```
 
-CAMERA: Locked-off camera at chest height, full-body wide shot, both brothers visible from crown to feet, background slightly out of focus. Abacaxão stands on the left, Caxinho on the right.
+### Trecho 4 (7.40 a 10.15 s)
 
-ACTION: Caxinho glances at the camera for an instant with a sly half-smile, then points at the barbell on the floor and crosses his arms. Abacaxão looks surprised, then grins, bends down, grabs the barbell and lifts it above his head in one powerful move right at the end.
+Quadro inicial: `../v2/quadros/cena02_t4.png`
 
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Caxinho (higher, raspy, cheeky young male voice, sly): "Então levanta cem vezes, pra eu aprender!"
-- Abacaxão (deep, warm adult male voice, cheerful): "Cem? Deixa comigo!"
+Fala: **Caxinho**, "Então levanta cem vezes, pra eu aprender!"
 
-SOUND: heavy metal lifting. No narration, no on-screen subtitles.
+```text
+3D animated film. The short yellow pineapple brother talks sweetly and begs, his mouth opening wide and closing again and again while speaking, shaking his clasped hands up and down, leaning toward his brother. The tall brother listens, raises his eyebrows and tilts his head, mouth closed. Static camera. Natural soft light and colors.
+```
+
+### Trecho 5 (10.15 a 12.25 s)
+
+Quadro inicial: `../v2/quadros/cena02_t5.png`
+
+Fala: **Abacaxão**, "Cem? Deixa comigo!"
+
+```text
+3D animated film. The tall orange pineapple brother talks with a confident smile, his mouth opening wide and closing again and again while speaking, nodding, then reaches down with both hands and grabs the steel bar of the barbell. The barbell stays on the floor. Static camera. Natural soft light and colors.
+```
+
+### Trecho 6 (12.25 a 13.62 s)
+
+Quadro inicial: `../v2/quadros/cena02_t6.png`
+
+Sem fala.
+
+```text
+3D animated film. The tall orange pineapple brother pushes the barbell up above his head and holds it, arms strong, proud smile. The short brother watches with a sly smile and nods. The barbell keeps its shape. Static camera. Natural soft light and colors.
 ```
 
 ## Cena 3: A trapaça
 
-Duração total: 14,8 s. Imagem do cenário: `../cenarios/laje_entardecer.png`
+Duração: 14,8 s. Áudio: `../audio/cena03_mix.wav`
 
-### Cena 3, trecho A (cerca de 6,8 s)
+### Trecho 1 (0.00 a 2.05 s)
+
+Quadro inicial: `../v2/quadros/cena03_t1.png`
+
+Fala: **Abacaxão**, "Noventa e nove, cem! Acabaram meus braços." (parte da fala)
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
-
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
-
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
-
-LOCATION: A concrete rooftop terrace with an improvised gym in a Brazilian hillside neighborhood. Large blue plastic water tank on orange bricks on the left, low exposed-brick wall with peeling plaster behind, potted plants, wooden crate, coiled green hose, wooden weight bench and a rusty rack holding a barbell with blue-and-cream cans on the right. The floor is cracked concrete. Abacaxão holds the homemade barbell at the start: a steel bar with a cement-filled can at each end, one painted red and cream, the other yellow and cream. Clothesline with colorful laundry, utility pole with tangled wires, stacked brick and painted houses climbing the hill, a long stairway, distant sea and hills.
-
-LIGHT: Golden sunset light, orange hazy sky, deep warm shadows, a few lit windows on the hill.
-
-CAMERA: Locked-off camera at chest height, full-body wide shot, both brothers visible from crown to feet, background slightly out of focus. Abacaxão stands on the left, Caxinho on the right.
-
-ACTION: Abacaxão finishes his last repetitions with the barbell overhead, arms trembling. He puts it down heavily and bends over, hands on his knees, breathing hard, small drops of sweat on his face. Caxinho watches with crossed arms, then opens his hands and talks with fake kindness.
-
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Abacaxão (deep, warm adult male voice, exhausted): "Noventa e nove, cem! Acabaram meus braços."
-- Caxinho (higher, raspy, cheeky young male voice, cheerful): "Perfeito! Descansa, que eu arrumo os pesos."
-
-SOUND: heavy metal hitting concrete, panting. No narration, no on-screen subtitles.
+3D animated film. The tall orange pineapple brother shouts with effort, his mouth opening wide and closing again and again while speaking, arms trembling, bending and pushing the barbell up above his head one last time, sweating. The barbell keeps its shape. Static camera. Natural soft light and colors.
 ```
 
-### Cena 3, trecho B (cerca de 8,0 s)
+### Trecho 2 (2.05 a 4.12 s)
+
+Quadro inicial: `../v2/quadros/cena03_t2.png`
+
+Fala: **Abacaxão**, "Noventa e nove, cem! Acabaram meus braços." (parte da fala)
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
+3D animated film. The tall orange pineapple brother talks exhausted, his mouth opening wide and closing again and again while speaking, breathing heavily, shoulders rising and falling, shaking his tired hanging arms, lowering his head. Static camera. Natural soft light and colors.
+```
 
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
+### Trecho 3 (4.12 a 6.85 s)
 
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
+Quadro inicial: `../v2/quadros/cena03_t3.png`
 
-LOCATION: A concrete rooftop terrace with an improvised gym in a Brazilian hillside neighborhood. Large blue plastic water tank on orange bricks on the left, low exposed-brick wall with peeling plaster behind, potted plants, wooden crate, coiled green hose, wooden weight bench and a rusty rack holding a barbell with blue-and-cream cans on the right. On the cracked concrete floor, a homemade barbell: a steel bar with a cement-filled can at each end, one painted red and cream, the other yellow and cream. Clothesline with colorful laundry, utility pole with tangled wires, stacked brick and painted houses climbing the hill, a long stairway, distant sea and hills.
+Fala: **Caxinho**, "Perfeito! Descansa, que eu arrumo os pesos."
 
-LIGHT: Golden sunset light, orange hazy sky, deep warm shadows, a few lit windows on the hill.
+```text
+3D animated film. The short yellow pineapple brother talks with a sweet cheerful smile, his mouth opening wide and closing again and again while speaking, moving both open hands in a helpful gesture. The tall brother breathes heavily and nods slowly, mouth closed. Static camera. Natural soft light and colors.
+```
 
-CAMERA: Locked-off full-body wide shot at chest height, Abacaxão on the left, Caxinho on the right. After Abacaxão leaves, cut to a medium shot of Caxinho alone. For the last sentence, cut back to the full-body wide shot.
+### Trecho 4 (6.85 a 8.70 s)
 
-ACTION: Abacaxão, tired and grateful, rests a hand on Caxinho's shoulder and speaks. Then he turns and walks slowly out of frame to the left. For about two seconds nobody speaks. Caxinho waves goodbye with a smile. Only when he is alone does his smile turn sly; he looks at the camera, tells his plan in a low voice, points at the barbell and at the end rests one foot on it.
+Quadro inicial: `../v2/quadros/cena03_t4.png`
 
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Abacaxão (deep, warm adult male voice, cheerful): "Você é o melhor irmão do mundo."
-- Caxinho (higher, raspy, cheeky young male voice, sly): "Coitado. O dele vai cheio de cimento. O meu vai vazio!"
+Fala: **Abacaxão**, "Você é o melhor irmão do mundo."
 
-SOUND: slow footsteps moving away, then a light tap on a hollow can. No narration, no on-screen subtitles.
+```text
+3D animated film. The tall orange pineapple brother talks gratefully, his mouth opening wide and closing again and again while speaking, patting the shoulder of his little brother, nodding. The short brother smiles up at him and blinks, mouth closed. Static camera. Natural soft light and colors.
+```
+
+### Trecho 5 (8.70 a 11.45 s)
+
+Quadro inicial: `../v2/quadros/cena03_t5.png`
+
+Fala: **Caxinho**, "Coitado. O dele vai cheio de cimento. O meu vai vazio!" (parte da fala)
+
+```text
+3D animated film. In the background the tall orange pineapple brother walks away slowly with tired steps, his back to the camera. In the foreground the short yellow pineapple brother watches him leave, then turns his eyes to the camera and whispers one word with a sly grin, hand beside his mouth. Static camera. Natural soft light and colors.
+```
+
+### Trecho 6 (11.45 a 14.83 s)
+
+Quadro inicial: `../v2/quadros/cena03_t6.png`
+
+Fala: **Caxinho**, "Coitado. O dele vai cheio de cimento. O meu vai vazio!" (parte da fala)
+
+```text
+3D animated film. The short yellow pineapple brother talks to the camera with a sly grin, his mouth opening wide and closing again and again while speaking, pointing at the can full of cement on the floor, then shaking the empty can in his other hand. The can on the floor stays still. Static camera. Natural soft light and colors.
 ```
 
 ## Cena 4: O torneio
 
-Duração total: 13,5 s. Imagem do cenário: `../cenarios/rua_dia.png`
+Duração: 13,5 s. Áudio: `../audio/cena04_mix.wav`
 
-### Cena 4, trecho A (cerca de 7,3 s)
+### Trecho 1 (0.00 a 2.10 s)
+
+Quadro inicial: `../v2/quadros/cena04_t1.png`
+
+Fala: **Caxinho**, "Chegou a hora! Um peso pra cada um."
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
-
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
-
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
-
-LOCATION: A narrow cobblestone street in a Brazilian hillside neighborhood. A long, worn concrete stairway climbs in the center background. Left: a low wall with colorful abstract graffiti, exposed brick, a big banana-like plant and a rusty green barrel. Right: a brick house with peeling plaster, a barred window, a drainpipe and terracotta potted plants. Overhead wires and hanging laundry. A cream cloth banner with red stripes hangs across the top and reads exactly "TORNEIO DO MAIS FORTE". Two identical homemade barbells lie on the cobblestones, one in front of each brother; each is a steel bar with one red-and-cream can and one yellow-and-cream can.
-
-LIGHT: Warm sunny daylight, crisp shadows of leaves and wires on the stairs, warm bounce light from the walls.
-
-CAMERA: Locked-off camera at chest height, full-body wide shot, both brothers visible from crown to feet, background slightly out of focus. Abacaxão stands on the left, Caxinho on the right.
-
-ACTION: Caxinho opens his arms and shows the two barbells. Abacaxão, friendly, puts a hand on his brother's shoulder and wishes him luck, then steps back to his own barbell. Caxinho glances at the camera with a sly look and crosses his arms. Abacaxão starts to bend over his barbell.
-
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Caxinho (higher, raspy, cheeky young male voice, cheerful): "Chegou a hora! Um peso pra cada um."
-- Abacaxão (deep, warm adult male voice, cheerful): "Boa sorte, Caxinho. Que vença o mais forte!"
-- Caxinho (higher, raspy, cheeky young male voice, sly): "Pode ir primeiro, irmão."
-
-SOUND: distant street sounds. No narration, no on-screen subtitles.
+3D animated film. The short yellow pineapple brother talks like a cheerful host, his mouth opening wide and closing again and again while speaking, swinging his open arms wide. The tall brother smiles and nods, mouth closed. The banner stays still. Static camera. Natural soft light and colors.
 ```
 
-### Cena 4, trecho B (cerca de 6,2 s)
+### Trecho 2 (2.10 a 5.33 s)
+
+Quadro inicial: `../v2/quadros/cena04_t2.png`
+
+Fala: **Abacaxão**, "Boa sorte, Caxinho. Que vença o mais forte!"
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
+3D animated film. The tall orange pineapple brother talks warmly, his mouth opening wide and closing again and again while speaking, patting the shoulder of his little brother and shaking his raised fist. The short brother smiles and nods, mouth closed. Static camera. Natural soft light and colors.
+```
 
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
+### Trecho 3 (5.33 a 7.40 s)
 
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
+Quadro inicial: `../v2/quadros/cena04_t3.png`
 
-LOCATION: A narrow cobblestone street in a Brazilian hillside neighborhood. A long, worn concrete stairway climbs in the center background. Left: a low wall with colorful abstract graffiti, exposed brick, a big banana-like plant and a rusty green barrel. Right: a brick house with peeling plaster, a barred window, a drainpipe and terracotta potted plants. Overhead wires and hanging laundry. A cream cloth banner with red stripes hangs across the top and reads exactly "TORNEIO DO MAIS FORTE". Two identical homemade barbells lie on the cobblestones, one in front of each brother; each is a steel bar with one red-and-cream can and one yellow-and-cream can.
+Fala: **Caxinho**, "Pode ir primeiro, irmão."
 
-LIGHT: Warm sunny daylight, crisp shadows of leaves and wires on the stairs, warm bounce light from the walls.
+```text
+3D animated film. The short yellow pineapple brother talks slyly, his mouth opening wide and closing again and again while speaking, waving his open hand to the left to invite his brother, tilting his head, one eyebrow going up. Static camera. Natural soft light and colors.
+```
 
-CAMERA: Locked-off camera at chest height, full-body wide shot, both brothers visible from crown to feet, background slightly out of focus. Abacaxão stands on the left, Caxinho on the right.
+### Trecho 4 (7.40 a 10.78 s)
 
-ACTION: Abacaxão grips his barbell and pulls with all his strength, muscles tense, body shaking, but the barbell does not move at all. He looks confused, tries again and fails, then lets go and bends over, tired. Caxinho grabs his own barbell and lifts it above his head in one quick, effortless move, smiling at the camera. Abacaxão stares, shocked.
+Quadro inicial: `../v2/quadros/cena04_t4.png`
 
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Abacaxão (deep, warm adult male voice, surprised): "Que peso é esse? Não sai do chão!"
-- Caxinho (higher, raspy, cheeky young male voice, cheerful): "Olha pra mim, então!"
+Fala: **Abacaxão**, "Que peso é esse? Não sai do chão!"
 
-SOUND: metal creaking under effort, then a light tin rattle. No narration, no on-screen subtitles.
+```text
+3D animated film. The tall orange pineapple brother pulls hard on the steel bar with both hands, arms and shoulders trembling, and talks in shock, his mouth opening wide and closing again and again while speaking, shaking his head. The heavy barbell does not leave the ground. Static camera. Natural soft light and colors.
+```
+
+### Trecho 5 (10.78 a 13.46 s)
+
+Quadro inicial: `../v2/quadros/cena04_t5.png`
+
+Fala: **Caxinho**, "Olha pra mim, então!"
+
+```text
+3D animated film. The short yellow pineapple brother talks and shows off, his mouth opening wide and closing again and again while speaking, then easily raises the barbell with both hands from his belly to high above his head, smiling. The barbell keeps its shape. Static camera. Natural soft light and colors.
 ```
 
 ## Cena 5: A virada
 
-Duração total: 14,7 s. Imagem do cenário: `../cenarios/rua_dia.png`
+Duração: 14,7 s. Áudio: `../audio/cena05_mix.wav`
 
-### Cena 5, trecho A (cerca de 6,0 s)
+### Trecho 1 (0.00 a 2.70 s)
+
+Quadro inicial: `../v2/quadros/cena05_t1.png`
+
+Fala: **Caxinho**, "Ganhei! Sou o mais forte do morro!"
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
-
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
-
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
-
-LOCATION: A narrow cobblestone street in a Brazilian hillside neighborhood. A long, worn concrete stairway climbs in the center background. Left: a low wall with colorful abstract graffiti, exposed brick, a big banana-like plant and a rusty green barrel. Right: a brick house with peeling plaster, a barred window, a drainpipe and terracotta potted plants. Overhead wires and hanging laundry. A cream cloth banner with red stripes hangs across the top and reads exactly "TORNEIO DO MAIS FORTE". Two identical homemade barbells: Abacaxão's lies on the cobblestones in front of him, Caxinho's is in his hands at the start; each is a steel bar with one red-and-cream can and one yellow-and-cream can.
-
-LIGHT: Warm sunny daylight, crisp shadows of leaves and wires on the stairs, warm bounce light from the walls.
-
-CAMERA: Locked-off camera at chest height, full-body wide shot, both brothers visible from crown to feet, background slightly out of focus. Abacaxão stands on the left, Caxinho on the right.
-
-ACTION: Caxinho starts with his barbell held overhead, celebrating. He drops it: it hits the cobblestones, bounces lightly and rolls a little, clearly empty and light, with a hollow tin sound. He raises his fists. Abacaxão looks at the barbell, understands the trick, frowns and points at it, then looks at his brother, hurt and angry.
-
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Caxinho (higher, raspy, cheeky young male voice, cheerful): "Ganhei! Sou o mais forte do morro!"
-- Abacaxão (deep, warm adult male voice, angry): "Esse peso está vazio! Você me enganou, Caxinho?"
-
-SOUND: a hollow empty can hitting stone. No narration, no on-screen subtitles.
+3D animated film. The short yellow pineapple brother celebrates and shouts with joy, his mouth opening wide and closing again and again while speaking, pumping the barbell up and down above his head, jumping lightly, big smile. The barbell keeps its shape. Static camera. Natural soft light and colors.
 ```
 
-### Cena 5, trecho B (cerca de 5,8 s)
+### Trecho 2 (2.70 a 6.07 s)
+
+Quadro inicial: `../v2/quadros/cena05_t2.png`
+
+Fala: **Abacaxão**, "Esse peso está vazio! Você me enganou, Caxinho?"
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
-
-CHARACTERS:
-ABACAXÃO, the older and stronger brother: about 1.90 m tall, very muscular, broad shoulders, smooth golden-orange skin. His whole head is a large ripe pineapple, amber-orange diamond-patterned rind around the sides and chin, with a tall, dense, spiky crown of green leaves. Smooth golden face set in the front of the fruit, big round brown eyes, thick dark-brown eyebrows, small human nose, wide mouth with white teeth. White ribbed tank top, thick gold chain with a small diamond-shaped pendant, red wristband on his left wrist, faded blue jeans bunched at the ankles, tan lace-up work boots. Kind, protective, naive.
-
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
-
-LOCATION: A narrow cobblestone street in a Brazilian hillside neighborhood. A long, worn concrete stairway climbs in the center background. Left: a low wall with colorful abstract graffiti, exposed brick, a big banana-like plant and a rusty green barrel. Right: a brick house with peeling plaster, a barred window, a drainpipe and terracotta potted plants. Overhead wires and hanging laundry. A cream cloth banner with red stripes hangs across the top and reads exactly "TORNEIO DO MAIS FORTE". Two identical homemade barbells lie on the cobblestones, one in front of each brother; each is a steel bar with one red-and-cream can and one yellow-and-cream can.
-
-LIGHT: Warm sunny daylight, crisp shadows of leaves and wires on the stairs, warm bounce light from the walls.
-
-CAMERA: Locked-off camera at chest height, full-body wide shot, both brothers visible from crown to feet, background slightly out of focus. Abacaxão stands on the left, Caxinho on the right.
-
-ACTION: Caxinho shrugs with a shameless smile and flexes a tiny biceps. Abacaxão calmly crosses his arms, serious, and delivers the news with a very small knowing smile at the end. Caxinho's smile slowly disappears.
-
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Caxinho (higher, raspy, cheeky young male voice, sly): "Enganei. O campeão agora sou eu!"
-- Abacaxão (deep, warm adult male voice, calm and serious): "Então, amanhã, o campeão enfrenta o gigante Jacão."
-
-SOUND: light wind and distant neighborhood ambience. No narration, no on-screen subtitles.
+3D animated film. The tall orange pineapple brother talks, hurt and angry, his mouth opening wide and closing again and again while speaking, shaking his pointing finger at the empty can, then looking to the right and shaking his head. The can stays still. Static camera. Natural soft light and colors.
 ```
 
-### Cena 5, trecho C (cerca de 2,8 s)
+### Trecho 3 (6.07 a 8.40 s)
+
+Quadro inicial: `../v2/quadros/cena05_t3.png`
+
+Fala: **Caxinho**, "Enganei. O campeão agora sou eu!"
 
 ```text
-Vertical 9:16 video. High-end cinematic 3D animated film look, physically based rendering, detailed fruit-skin, fabric, brick and concrete textures, soft subsurface scattering on the skin, fine dust in the air, natural color. Original characters with stylized human bodies and large pineapple heads.
+3D animated film. The short yellow pineapple brother talks to the camera with an arrogant grin, his mouth opening wide and closing again and again while speaking, flexing both thin arms up and down, wiggling his eyebrows. Static camera. Natural soft light and colors.
+```
 
-Only Caxinho is on screen in this shot.
+### Trecho 4 (8.40 a 11.75 s)
 
-CHARACTER:
-CAXINHO, the younger and weaker brother: about 1.50 m tall, clearly much shorter than his brother, very skinny, thin arms and legs, yellow-gold skin. His whole head is a pineapple, a bit oversized for his thin body, greener olive-yellow diamond-patterned rind, with a short, sparse, messy crown of green leaves. Smooth yellow face set in the front of the fruit, big expressive brown eyes, thick dark-brown eyebrows, small human nose, thin expressive mouth, often a sly half-smile. Oversized red T-shirt with a large worn white number 2 on the chest, thin green bracelet on his left wrist, light-blue denim shorts with frayed hems, blue-and-white flip-flops. Friendly on the outside, envious inside.
+Quadro inicial: `../v2/quadros/cena05_t4.png`
 
-LOCATION: A narrow cobblestone street in a Brazilian hillside neighborhood. A long, worn concrete stairway climbs in the center background. Left: a low wall with colorful abstract graffiti, exposed brick, a big banana-like plant and a rusty green barrel. Right: a brick house with peeling plaster, a barred window, a drainpipe and terracotta potted plants. Overhead wires and hanging laundry.
+Fala: **Abacaxão**, "Então, amanhã, o campeão enfrenta o gigante Jacão."
 
-LIGHT: Warm sunny daylight, crisp shadows of leaves and wires on the stairs, warm bounce light from the walls.
+```text
+3D animated film. The tall orange pineapple brother talks calmly with crossed arms, his mouth opening wide and closing again and again while speaking, nodding slowly, tilting his head, one eyebrow going up, then a small knowing smile. Static camera. Natural soft light and colors.
+```
 
-CAMERA: Locked-off medium close-up of Caxinho alone, eye level, blurred street behind him. After he speaks, cut a little closer to his face.
+### Trecho 5 (11.75 a 14.71 s)
 
-ACTION: Caxinho is frozen, eyes wide open. He looks up as if imagining someone enormous, then looks to the left where his brother stands off screen, then straight at the camera, scared. Hold on his shocked face for one second.
+Quadro inicial: `../v2/quadros/cena05_t5.png`
 
-DIALOGUE, spoken in Brazilian Portuguese, casual street tone, accurate lip sync, only the named character moves the mouth, in this exact order:
-- Caxinho (higher, raspy, cheeky young male voice, surprised): "Gigante? Que gigante?"
+Fala: **Caxinho**, "Gigante? Que gigante?"
 
-SOUND: a short beat of silence. No narration, no on-screen subtitles.
+```text
+3D animated film. The short yellow pineapple brother asks a terrified question, his mouth opening wide and closing again and again while speaking, hands shaking beside his face, looking left and right, then freezes with wide eyes and open mouth. Static camera. Natural soft light and colors.
 ```
