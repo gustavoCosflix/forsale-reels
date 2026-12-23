@@ -1,7 +1,7 @@
 #!/bin/bash
 # parte.sh N: espera as imagens, difunde e decodifica só os trechos da parte N e monta v2/parteNN.mp4 (retomável)
 cd "$(dirname "$0")"; PY=../../venvi/bin/python; N=$1
-if [ -z "$TRAVA" ]; then until $PY ids.py $N >/dev/null 2>&1; do sleep 10; done; TRAVA=1 exec flock ../modelo.lock "$0" $N; fi
+if [ -z "$TRAVA" ]; then until $PY ids.py $N >/dev/null 2>&1; do sleep 90; done; TRAVA=1 exec flock ../modelo.lock "$0" $N; fi
 export HF_HUB_OFFLINE=1 LD_PRELOAD=/usr/lib/x86_64-linux-gnu/libjemalloc.so.2
 DE=thp:always,dirty_decay_ms:3000,muzzy_decay_ms:3000; DI=thp:always,dirty_decay_ms:-1,muzzy_decay_ms:-1
 until [ $(awk '/MemAvailable/{print int($2/1024)}' /proc/meminfo) -gt 12000 ]; do sleep 3; done

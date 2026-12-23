@@ -1,0 +1,53 @@
+{
+ "cena": "cena03",
+ "trechos": [
+  {
+   "id": "cena03_t1",
+   "img": "quadros/cena03_t1.png",
+   "inicio": 0.0,
+   "fim": 2.05,
+   "fala": "c03_f01",
+   "prompt": "3D animated film. The tall orange pineapple brother shouts with effort, his mouth opening wide and closing again and again while speaking, arms trembling, bending and pushing the barbell up above his head one last time, sweating. The barbell keeps its shape. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena03_t2",
+   "img": "quadros/cena03_t2.png",
+   "inicio": 2.05,
+   "fim": 4.12,
+   "fala": "c03_f01",
+   "prompt": "3D animated film. The tall orange pineapple brother talks exhausted, his mouth opening wide and closing again and again while speaking, breathing heavily, shoulders rising and falling, shaking his tired hanging arms, lowering his head. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena03_t3",
+   "img": "quadros/cena03_t3.png",
+   "inicio": 4.12,
+   "fim": 6.85,
+   "fala": "c03_f02",
+   "prompt": "3D animated film. The short yellow pineapple brother talks with a sweet cheerful smile, his mouth opening wide and closing again and again while speaking, moving both open hands in a helpful gesture. The tall brother breathes heavily and nods slowly, mouth closed. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena03_t4",
+   "img": "quadros/cena03_t4.png",
+   "inicio": 6.85,
+   "fim": 8.7,
+   "fala": "c03_f03",
+   "prompt": "3D animated film. The tall orange pineapple brother talks gratefully, his mouth opening wide and closing again and again while speaking, patting the shoulder of his little brother, nodding. The short brother smiles up at him and blinks, mouth closed. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena03_t5",
+   "img": "quadros/cena03_t5.png",
+   "inicio": 8.7,
+   "fim": 11.45,
+   "fala": "c03_f04",
+   "prompt": "3D animated film. In the background the tall orange pineapple brother walks away slowly with tired steps, his back to the camera. In the foreground the short yellow pineapple brother watches him leave, then turns his eyes to the camera and whispers one word with a sly grin, hand beside his mouth. Static camera. Natural soft light and colors."
+  },
+  {
+   "id": "cena03_t6",
+   "img": "quadros/cena03_t6.png",
+   "inicio": 11.45,
+   "fim": 14.8333,
+   "fala": "c03_f04",
+   "prompt": "3D animated film. The short yellow pineapple brother talks to the camera with a sly grin, his mouth opening wide and closing again and again while speaking, pointing at the can full of cement on the floor, then shaking the empty can in his other hand. The can on the floor stays still. Static camera. Natural soft light and colors."
+  }
+ ]
+}
