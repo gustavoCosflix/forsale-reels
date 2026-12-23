@@ -169,18 +169,20 @@ Vídeos: `posts/reel-cilada1-ig.mp4` e `posts/reel-cilada1-fb.mp4`. Dados do an�
 
 ## Reel "Eu comprei este drone" (vídeo real do dono)
 
-Vídeos: `posts/reel-meudrone-ig.mp4` e `posts/reel-meudrone-fb.mp4`. Falta confirmar modelo, preço e link.
+Vídeos: `posts/reel-meudrone-ig.mp4` e `posts/reel-meudrone-fb.mp4`. Drone: GT8 da Genai (confirmado pelo dono). Falta o link de afiliado.
 
 **Legenda Instagram**
 
 > Publicidade
-> Eu comprei este drone. E recomendo 🚁
+> Eu comprei este drone, o GT8 da Genai. E recomendo 🚁
 >
 > 👍 Muito fácil de movimentar
 > 👍 A câmera é muito boa
 > 👎 Não tem retorno automático: cuide da bateria e da distância
 >
 > Veio com controle com tela, bolsa e 2 baterias. Na minha opinião, ótimo custo-benefício.
+>
+> 💰 R$ 428,45 no Pix com cupom, ou R$ 453,99 sem cupom. Visto em 23/12, pode mudar.
 >
 > 💬 Quer o link? Comenta DRONE.
 > 🧡 Segue @forsa_le26 pra ver os próximos achadinhos.
