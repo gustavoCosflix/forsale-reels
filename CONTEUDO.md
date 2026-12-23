@@ -141,3 +141,28 @@ Produtos: kit de ferramentas https://s.shopee.com.br/50baiDxqIq · drone S101 Ma
 > 📲 Canal grátis: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
 >
 > E a linha 🧡 por: "🧡 Segue a página pra ver os próximos 3."
+
+## Vale ou Cilada nº 1: drone GT8
+
+Vídeos: `posts/reel-cilada1-ig.mp4` e `posts/reel-cilada1-fb.mp4`. Dados do anúncio vistos em 23/12: R$ 428,45 no Pix com cupom, R$ 453,99 sem cupom, frete grátis com cupom (R$ 8,66 sem), nota 4,4 com 9 avaliações, 22 vendidos.
+
+**Legenda Instagram**
+
+> Publicidade
+> Drone com tela por R$ 428: vale ou cilada? 👀
+>
+> 🔎 Pista 1: R$ 428,45 só no Pix com cupom. Sem cupom, R$ 453,99.
+> 🔎 Pista 2: nota 4,4, mas com só 9 avaliações.
+> 🔎 Pista 3: o anúncio mostra controle com tela, 2 baterias e hélices extras.
+>
+> 💬 Comenta VALE ou CILADA.
+> 🧡 O resultado sai amanhã. Segue @forsa_le26 pra ver.
+>
+> Preço visto em 23/12, pode mudar. Posso receber comissão por links de afiliado, sem custo extra pra você.
+>
+> #achadinhos #drone #valeapena #comprasonline #dicasdecompras
+
+**Legenda Facebook:** igual, trocando a linha 🧡 por:
+
+> 🧡 O resultado sai amanhã. Segue a página pra ver.
+> 👉 Canal grátis de achadinhos no WhatsApp: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
