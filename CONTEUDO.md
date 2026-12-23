@@ -166,3 +166,28 @@ Vídeos: `posts/reel-cilada1-ig.mp4` e `posts/reel-cilada1-fb.mp4`. Dados do an�
 
 > 🧡 O resultado sai amanhã. Segue a página pra ver.
 > 👉 Canal grátis de achadinhos no WhatsApp: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+
+## Reel com voo real: drone GT8 + convite para o canal
+
+Vídeos: `posts/reel-gt8real-ig.mp4` e `posts/reel-gt8real-fb.mp4` (31 s, imagens e voz reais). Link do drone: https://s.shopee.com.br/4VfMxneaKr. Para gerar de novo: `bash gerador/real/montar.sh <pasta dos vídeos originais>`
+
+**Legenda Instagram**
+
+> Publicidade · link de afiliado
+> Drone com tela no controle: abri, liguei e botei pra voar 🚁
+>
+> 🔋 Vem com 2 baterias
+> 📺 A imagem aparece na tela do controle
+> 💰 R$ 428,45 no Pix com cupom (R$ 453,99 sem cupom)
+>
+> 📲 O link está no canal grátis do WhatsApp. Comenta CANAL ou toca no link da bio.
+> 💬 Pra onde você voaria primeiro?
+>
+> Preço visto em 23/12, pode mudar. Posso receber comissão, sem custo extra pra você.
+>
+> #drone #achadinhos #achadinhosshopee #dronebrasil #ofertas
+
+**Legenda Facebook:** igual, trocando a linha 📲 por:
+
+> 👉 Entra no canal grátis do WhatsApp: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+> 🛒 Drone GT8 na Shopee: https://s.shopee.com.br/4VfMxneaKr
