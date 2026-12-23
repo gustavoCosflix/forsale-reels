@@ -176,11 +176,11 @@ Vídeos: `posts/reel-meudrone-ig.mp4` e `posts/reel-meudrone-fb.mp4`. Falta conf
 > Publicidade
 > Eu comprei este drone. E recomendo 🚁
 >
-> ✔ Dobra e cabe na bolsa
-> ✔ Controle com tela
-> ✔ 2 baterias
+> 👍 Muito fácil de movimentar
+> 👍 A câmera é muito boa
+> 👎 Não tem retorno automático: cuide da bateria e da distância
 >
-> Na minha opinião, ótimo custo-benefício.
+> Veio com controle com tela, bolsa e 2 baterias. Na minha opinião, ótimo custo-benefício.
 >
 > 💬 Quer o link? Comenta DRONE.
 > 🧡 Segue @forsa_le26 pra ver os próximos achadinhos.

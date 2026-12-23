@@ -1,5 +1,5 @@
 // quadros do vídeo do dono em gerador/_v/ (não versionados)
-C=[0,5,11,17,23,30].map(x=>x*B);
+C=[0,5,10,15,20,26,32].map(x=>x*B);
 const F=550,q=(t,u)=>`<img decoding=sync class=f src="_v/${String(Math.max(1,Math.min(F,Math.round((t+u)*30)+1))).padStart(4,'0')}.jpg">`;
 const veu='<div style="background:linear-gradient(#0c0704c8,#0c0704a0 520px,#0c070400 860px,#0c070400 1300px,#0c070470 1920px)"></div>';
 const clipe=(t,z=.012)=>u=>`<div class=cn><div style="transform-origin:540px 1050px;transform:scale(${1+z*u})">${q(t,u)}</div>${veu}</div>`;
@@ -7,7 +7,8 @@ const aviso='<div style="position:absolute;right:150px;top:272px;font-size:28px;
 const faixa=(u,t,t0=B)=>{const o=out((u-t0)/.3);return `<div style="position:absolute;left:84px;top:1400px;max-width:846px;font-size:50px;font-weight:750;line-height:1.22;background:#0c0704d8;border-radius:26px;padding:24px 34px;opacity:${o};transform:translateY(${(1-o)*30}px)">${t}</div>`+aviso};
 const S=[
 {fs:120,h:'Eu comprei<br><b>este drone</b>',cena:clipe(.3),html:u=>faixa(u,'Olha o que veio.')},
-{k:'O DRONE',h:'Dobra e cabe<br>na <b>bolsa</b>',cena:clipe(7.8),html:u=>faixa(u,'Compacto pra levar.')},
-{k:'O CONTROLE',h:'Já vem com<br><b>tela</b>',cena:clipe(3.9),html:u=>faixa(u,'Tela no próprio controle.')},
-{k:'NO KIT',h:'Bolsa e<br><b>2 baterias</b>',cena:clipe(11.9),html:u=>aviso},
-{last:1,btn:['Comenta DRONE','Comenta DRONE'],h:'Eu <b>recomendo</b>',p:'Ótimo custo-benefício, na minha opinião.',cena:u=>`<div class=cn><div style="transform:scale(1.12);filter:blur(9px) brightness(.55)">${q(14.6,u*.7)}</div><div style="background:#0c070466"></div></div>`,}];
+{k:'NO KIT',h:'Tela, bolsa e<br><b>2 baterias</b>',cena:clipe(12.1),html:u=>aviso},
+{k:'GOSTEI',h:'Muito fácil de<br><b>movimentar</b>',cena:clipe(3.9),html:u=>aviso},
+{k:'GOSTEI',h:'A câmera é<br><b>muito boa</b>',cena:clipe(8.2),html:u=>aviso},
+{k:'PONTO FRACO',h:'Não tem retorno<br><b style="color:#ff5a4d">automático</b>',cena:clipe(14.2),html:u=>faixa(u,'Cuide da bateria e da distância.',1.5*B)},
+{last:1,btn:['Comenta DRONE','Comenta DRONE'],h:'Mesmo assim,<br><b>recomendo</b>',p:'Ótimo custo-benefício, na minha opinião.',cena:u=>`<div class=cn><div style="transform:scale(1.12);filter:blur(9px) brightness(.55)">${q(14.6,u*.7)}</div><div style="background:#0c070466"></div></div>`,}];
