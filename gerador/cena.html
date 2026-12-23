@@ -13,6 +13,10 @@ p{position:absolute;left:84px;width:846px;top:1356px;font-size:48px;line-height:
 svg{position:absolute;left:84px;top:880px;overflow:visible}svg text{font-family:M;font-weight:800}
 .btn{position:absolute;left:84px;top:1240px;background:#ff7a1a;color:#120b07;font-size:62px;font-weight:850;padding:30px 50px;border-radius:24px}
 .ad{position:absolute;left:84px;top:1430px;font-size:36px;font-weight:700;color:#ffb37a}
+.cn{position:absolute;inset:0;z-index:-1;overflow:hidden}.cn>div{position:absolute;inset:0}.cn img{position:absolute}
+.cn .f{inset:0;width:1080px;height:1920px}.cn .v{background:linear-gradient(#0c0704b0,#0c070499 600px,#0c070400 860px,#0c070400 1400px,#0c070480 1920px)}
+.som{position:absolute;border-radius:50%;background:#000;filter:blur(22px)}.foto h1,.foto p,.foto .ad{text-shadow:0 3px 18px #000a}.foto p{color:#fff}
+.logo,#prog{z-index:1}#wipe{z-index:2}
 #wipe{position:absolute;top:-200px;height:2320px;width:1700px;background:#ff7a1a;transform-origin:center}
 </style><div id=glow></div><div id=alert></div><div class=logo>For<i>Sale</i><small>ACHADINHOS</small></div><div id=prog></div><div id=root></div><div id=wipe></div>
 <script>
@@ -28,7 +32,7 @@ document.write(`<script src=roteiro-${new URLSearchParams(location.search).get('
 <script>
 document.getElementById('prog').innerHTML='<i><u></u></i>'.repeat(S.length-2);
 const Z=S.length-1;function draw(t){let i=0;while(i<Z&&t>=C[i+1]-1e-6)i++;const s=S[i],u=t-C[i],$=x=>document.getElementById(x);
- const e=(d,l)=>i==0?1:out((u-d)/l),st=k=>`opacity:${k};transform:translateY(${(1-k)*50}px)`;let H='';
+ const e=(d,l)=>i==0?1:out((u-d)/l),st=k=>`opacity:${k};transform:translateY(${(1-k)*50}px)`;let H=s.cena?s.cena(u):'';$('glow').style.opacity=s.cena?0:1;
  if(i>0&&i<Z)H+=`<div class="n${s.k?' k':''}" style="transform-origin:left;transform:scale(${.6+.4*back(u/.35)})">${s.k||i}</div>`;
  const big=s.tam?`top:580px;font-size:${s.tam}px;white-space:nowrap;`:i==0?`font-size:${s.fs||116}px;top:440px;width:900px;`:i==Z?'top:480px;font-size:128px;':'';
  H+=`<h1 style="${big}${st(e(.08,.35))}">${s.h}</h1>`;
@@ -36,7 +40,7 @@ const Z=S.length-1;function draw(t){let i=0;while(i<Z&&t>=C[i+1]-1e-6)i++;const 
   H+=`<div class=btn style="top:1150px;transform-origin:left;transform:scale(${Math.max(0,k*pul)})">${(s.btn||['Comenta CANAL','Link na legenda'])[+fb]}</div>${s.btn?'':'<div class=ad style="top:1360px">Publicidade: o canal tem links de afiliado</div>'}`}
  else if(s.html)H+=s.html(u);
  else H+=`<svg width=846 height=430 style="${i==0?'top:930px;':''}opacity:${e(.25,.35)}">${s.a(u)}</svg><p style="${st(e(.35,.35))}">${s.p}</p>`;
- $('root').innerHTML='<section>'+H+'</section>';
+ $('root').innerHTML=`<section class="${s.cena?'foto':''}">`+H+'</section>';
  $('glow').style.left=(-420+t/D*360)+'px';$('alert').style.opacity=s.red?1:0;
  $('prog').style.opacity=i>0&&i<Z?1:0;document.querySelectorAll('#prog u').forEach((x,j)=>x.style.width=(j+1<i?100:j+1==i?100*u/(C[i+1]-C[i]):0)+'%');
  let w=-1;for(const c of C.slice(1,Z+1)){const q=(t-c+.2)/.4;if(q>0&&q<1)w=q}
