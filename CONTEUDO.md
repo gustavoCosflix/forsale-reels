@@ -169,7 +169,7 @@ Vídeos: `posts/reel-cilada1-ig.mp4` e `posts/reel-cilada1-fb.mp4`. Dados do an�
 
 ## Reel "Eu comprei este drone" (vídeo real do dono)
 
-Vídeos: `posts/reel-meudrone-ig.mp4` e `posts/reel-meudrone-fb.mp4`. Drone: GT8 da Genai (confirmado pelo dono). Falta o link de afiliado.
+Vídeos: `posts/reel-meudrone-ig.mp4` e `posts/reel-meudrone-fb.mp4`. Drone: GT8 da Genai (comprado e filmado pelo dono). Link: https://s.shopee.com.br/4VfMxneaKr
 
 **Legenda Instagram**
 
@@ -184,14 +184,16 @@ Vídeos: `posts/reel-meudrone-ig.mp4` e `posts/reel-meudrone-fb.mp4`. Drone: GT8
 >
 > 💰 R$ 428,45 no Pix com cupom, ou R$ 453,99 sem cupom. Visto em 23/12, pode mudar.
 >
-> 💬 Quer o link? Comenta DRONE.
+> 💬 Quer o link? Comenta DRONE. Também está no canal, no link da bio.
 > 🧡 Segue @forsa_le26 pra ver os próximos achadinhos.
 >
 > Posso receber comissão por links de afiliado, sem custo extra pra você.
 >
 > #drone #achadinhos #custobeneficio #comprasonline #valeapena
 
-**Legenda Facebook:** igual, trocando a linha 🧡 por:
+**Legenda Facebook:** igual, trocando as linhas 💬 e 🧡 por:
 
+> 🛒 Drone GT8 na Shopee: https://s.shopee.com.br/4VfMxneaKr
 > 👉 Canal grátis de achadinhos no WhatsApp: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+> 💬 Você já pilotou um drone? Comenta DRONE se ficou com alguma dúvida.
 > 🧡 Segue a página pra ver os próximos.
