@@ -121,23 +121,23 @@ Produtos: kit de ferramentas https://s.shopee.com.br/50baiDxqIq · drone S101 Ma
 > Publicidade · links de afiliado
 > Você não precisa desses 3. Mas vai querer 👀
 >
-> 1️⃣ Kit de ferramentas na maleta
-> 2️⃣ Drone S101 Max
-> 3️⃣ Parafusadeira Wap 12V
+> 1️⃣ Kit de ferramentas na maleta: R$ 28,99
+> 2️⃣ Drone S101 Max: R$ 326,92
+> 3️⃣ Parafusadeira Wap 12V: R$ 129,90
 >
 > 💬 Qual você levaria: 1, 2 ou 3?
-> 📲 Preço atualizado e link no canal grátis do WhatsApp. Comenta CANAL ou toca no link da bio.
+> 📲 Link no canal grátis do WhatsApp. Comenta CANAL ou toca no link da bio.
 > 🧡 Segue @forsa_le26 pra ver os próximos 3.
 >
-> Posso receber comissão, sem custo extra pra você. Preço e estoque mudam: confira o anúncio e as avaliações antes de comprar.
+> Posso receber comissão, sem custo extra pra você. Preços vistos em 23/12, sem frete, e podem mudar: confira o anúncio e as avaliações antes de comprar.
 >
 > #achadinhos #ferramentas #drone #parafusadeira #achadinhosshopee
 
-**Legenda Facebook:** igual, trocando a linha 📲 pelos três links:
+**Legenda Facebook:** igual, trocando a lista e a linha 📲 por:
 
-> 1️⃣ Kit de ferramentas: https://s.shopee.com.br/50baiDxqIq
-> 2️⃣ Drone S101 Max: https://s.shopee.com.br/1gL8k6AX40
-> 3️⃣ Parafusadeira Wap: https://s.shopee.com.br/30qWKY5SMO
+> 1️⃣ Kit de ferramentas, R$ 28,99: https://s.shopee.com.br/50baiDxqIq
+> 2️⃣ Drone S101 Max, R$ 326,92: https://s.shopee.com.br/1gL8k6AX40
+> 3️⃣ Parafusadeira Wap, R$ 129,90: https://s.shopee.com.br/30qWKY5SMO
 > 📲 Canal grátis: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
 >
 > E a linha 🧡 por: "🧡 Segue a página pra ver os próximos 3."
