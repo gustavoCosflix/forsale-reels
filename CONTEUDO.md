@@ -169,12 +169,13 @@ Vídeos: `posts/reel-cilada1-ig.mp4` e `posts/reel-cilada1-fb.mp4`. Dados do an�
 
 ## Reel com voo real: drone GT8 + convite para o canal
 
-Vídeos: `posts/reel-gt8real-ig.mp4` e `posts/reel-gt8real-fb.mp4` (31 s, imagens e voz reais). Link do drone: https://s.shopee.com.br/4VfMxneaKr. Para gerar de novo: `bash gerador/real/montar.sh <pasta dos vídeos originais>`
+Vídeos: `posts/reel-gt8real-ig.mp4` e `posts/reel-gt8real-fb.mp4` (31 s, imagens e voz do vídeo da loja Genai; não escrever como se a ForSale tivesse testado). Link do drone: https://s.shopee.com.br/4VfMxneaKr. Para gerar de novo: `bash gerador/real/montar.sh <pasta dos vídeos originais>`
 
 **Legenda Instagram**
 
 > Publicidade · link de afiliado
-> Drone com tela no controle: abri, liguei e botei pra voar 🚁
+> Drone com tela no controle: da maleta direto pro céu 🚁
+> 🎥 Vídeo: loja Genai
 >
 > 🔋 Vem com 2 baterias
 > 📺 A imagem aparece na tela do controle
