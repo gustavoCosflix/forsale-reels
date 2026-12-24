@@ -197,3 +197,14 @@ Vídeos: `posts/reel-meudrone-ig.mp4` e `posts/reel-meudrone-fb.mp4`. Drone: GT8
 > 👉 Canal grátis de achadinhos no WhatsApp: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
 > 💬 Você já pilotou um drone? Comenta DRONE se ficou com alguma dúvida.
 > 🧡 Segue a página pra ver os próximos.
+
+## O Fareja, parte 1 (TikTok @canalcosflix.26)
+
+Mascote: vira-lata caramelo de bandana laranja, criado com IA. Vídeo: `posts/tiktok-fareja1.mp4`. Falas em `gerador/fareja/audio.py` + `ep1.js`. Valores do osso são de brincadeira.
+
+**Legenda**
+
+> Parte 1 · O Fareja 🐶 Ele quase caiu numa cilada por causa de um osso!
+> Você já pagou frete mais caro que o produto? Conta aqui 👇
+> Personagem feito com IA.
+> #ia #novelinhas #caramelo #viralata #comprasonline
