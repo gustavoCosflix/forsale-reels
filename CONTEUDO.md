@@ -222,3 +222,11 @@ Vídeo: `posts/fareja3.mp4`. Estilo da parte 1, começando direto na surpresa (c
 
 > Parte 3 · O Fareja jurou que não comprava mais nada 😂📦
 > Qual é a sua promessa de Ano Novo? Conta aqui 👇
+
+## Comercial do canal do WhatsApp (aguardando aprovação)
+
+- `posts/comercial-canal-anuncio.mp4`: para anúncio pago (Promover, visitas ao site). A fala diz "toca no botão aqui embaixo"; a parte de baixo da tela fica livre para o botão do TikTok.
+- `posts/comercial-canal-post.mp4`: para post comum. A fala diz "toca no link do meu perfil"; só usar com o link do canal no perfil.
+
+> Farejei um canal grátis de achadinhos no WhatsApp 🐶🧡 Vem farejar comigo!
+> Publicidade: o canal contém links de afiliado. Personagem feito com IA.
