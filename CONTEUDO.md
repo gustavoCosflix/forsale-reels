@@ -216,3 +216,14 @@ Mudança em relação à parte 1: começa direto na surpresa e termina com pergu
 
 > Parte 2 · O Fareja comprou uma mansão de Natal por R$ 20 😂🏠
 > Qual foi a sua pior compra pela internet? Conta aqui 👇
+
+## O Fareja, parte 3: o vilão da internet (ainda não publicado)
+
+Vídeo: `posts/fareja3.mp4`. Vozes em `gerador/fareja/falas3.py`. O vilão é um celular do mal; a oferta e a loja são inventadas.
+
+> Parte 3 · Well, well, well... 😈📱 O vilão da internet tentou enganar o Fareja!
+> Você já quase caiu numa dessas? Conta aqui 👇
+> Personagem feito com IA.
+> #ia #novelinhas #caramelo #golpe #comprasonline
+
+No Facebook, incluir: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
