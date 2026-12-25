@@ -216,7 +216,7 @@ Vídeo: `posts/fareja2.mp4`. A primeira versão (especial de Natal, cenas curtas
 > Parte 2 · O Fareja comprou uma mansão por R$ 20 😂🏠
 > Qual foi a sua pior compra pela internet? Conta aqui 👇
 
-## O Fareja, parte 3: promessas de Ano Novo (aguardando aprovação)
+## O Fareja, parte 3: promessas de Ano Novo (aprovado, programado para 25/12 às 20h30)
 
 Vídeo: `posts/fareja3.mp4`. Estilo da parte 1, começando direto na surpresa (cercado de caixas).
 
