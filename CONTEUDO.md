@@ -230,3 +230,11 @@ Vídeo: `posts/fareja3.mp4`. Estilo da parte 1, começando direto na surpresa (c
 
 > Farejei um canal grátis de achadinhos no WhatsApp 🐶🧡 Vem farejar comigo!
 > Publicidade: o canal contém links de afiliado. Personagem feito com IA.
+
+## O Fareja e os fogos (aguardando aprovação, previsto para 29/12)
+
+Vídeo: `posts/fareja-fogos.mp4`.
+
+> O seu cachorro também se esconde na hora dos fogos? 🐶🎆
+> Feche a janela, ligue a TV, fique por perto e confira o telefone na plaquinha.
+> Manda pra quem tem cachorro.
