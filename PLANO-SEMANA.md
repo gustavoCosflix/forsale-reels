@@ -5,10 +5,10 @@ Método: `ig-plan` (instagram-agent-skill), adaptado. Meta: segurar mais de 3 se
 | Dia | Horário | Post | Tipo | Por quê |
 |---|---|---|---|---|
 | Sex 25/12 | 20h30 | O Fareja, parte 3: promessas de Ano Novo | história | aprovado e programado |
-| Sáb 26/12 | 20h30 | Comercial do canal (`posts/comercial-canal-post.mp4`) | oferta | leva ao canal pelo link do perfil |
+| Sáb 26/12 | 20h30 | Comercial do canal (`posts/comercial-canal-post.mp4`) (programado no Instagram e no Facebook) | oferta | leva ao canal pelo link do perfil |
 | Dom 27/12 | - | sem post: responder comentários e olhar os números | - | - |
 | Seg 28/12 | 20h30 | "Eu comprei este drone", só no TikTok | prova | já saiu no Instagram e no Facebook |
-| Ter 29/12 | 20h30 | O Fareja e os fogos | opinião | tema da virada, fácil de compartilhar |
+| Ter 29/12 | 20h30 | O Fareja e os fogos (programado nas três redes) | opinião | tema da virada, fácil de compartilhar |
 | Qui 31/12 | - | sem post | - | - |
 | Sex 01/01 | 20h30 | O Fareja: 3 coisas para olhar antes de comprar | ensina | começo de ano, para salvar |
 
