@@ -19,4 +19,4 @@ const S=[
 {h:'',cena:u=>cao(1,u,'m'),html:u=>tit+leg(1,u)+sel(u,q(1,'frete'),'left:80px;top:1230px;font-size:60px','✅ Ver o frete',-2)+sel(u,q(1,'medidas'),'left:80px;top:1340px;font-size:60px','✅ Ler as medidas',1)+sel(u,q(1,'pressa'),'left:80px;top:1450px;font-size:60px','✅ Sem pressa',-1)},
 {h:'',cena:u=>cao(2,u,'n'),html:u=>tit+leg(2,u)+sel(u,q(2,'cinquenta'),'left:80px;top:1380px;font-size:92px;'+v,'🔔 50% OFF')},
 {h:'',cena:u=>cao(3,u,'d'),html:u=>tit+leg(3,u)+sel(u,q(3,'três'),'left:80px;top:1400px;font-size:80px;'+v,'⏱️ 3 segundos')},
-{h:'',cena:u=>cao(4,u,'p'),html:u=>tit+leg(4,u)+sel(u,q(4,'conta'),'left:80px;top:1350px;font-size:76px;background:#ff7a1a','Conta aqui 👇',-2)+ia}];
+{h:'',cena:u=>cao(4,u,'p'),html:u=>leg(4,u).replace('style="','style="top:1130px;')+sel(u,q(4,'conta'),'left:80px;top:1350px;font-size:76px;background:#ff7a1a','Conta aqui 👇',-2)+ia}];
