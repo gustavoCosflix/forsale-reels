@@ -16,7 +16,7 @@ const cao=(i,u,n,z0=1.03,z=.02)=>{const m=boca(i,u),e=1.12-.12*out(u/.25),k=Math
 const sel=(u,t0,css_,t,r=-4)=>{const k=back((u-t0)/.3);return k>0?`<div class=sel style="${css_};transform:rotate(${r}deg) scale(${k})">${t}</div>`:''};
 const q=(i,n)=>D_[i].pal.find(p=>p[0].toLowerCase().startsWith(n))[1],ia='<div class=ia>personagem feito com IA</div>',tit='<div class=tit>Publicidade · canal com links de afiliado</div>';
 // área livre: abaixo de 1450 entra o botão de verdade do TikTok quando o vídeo vira anúncio
-css.textContent+='.ia{top:128px;left:345px;width:390px;box-sizing:border-box;text-align:center}';
+css.textContent+='.ia{top:112px;left:290px;width:500px;box-sizing:border-box;text-align:center;white-space:nowrap}';
 const verde='background:#1fae54;color:#fff';
 // etiqueta inclinada que pulsa e aponta para baixo (BOTAO = anúncio; senão, post comum)
 const pilula=(u,t0)=>{const k=back((u-t0)/.35);if(k<=0)return'';const p=1+.045*Math.sin((u-t0)*7),d=14*Math.abs(Math.sin((u-t0)*4));return `<div style="position:absolute;left:70px;top:1130px;transform:rotate(-5deg) scale(${(k*p).toFixed(4)});transform-origin:320px 80px;background:#ffd23d;border-radius:90px;padding:14px;box-shadow:0 18px 50px #0008"><div style="${verde};border-radius:76px;padding:26px 46px;font-size:70px;font-weight:900;white-space:nowrap">ENTRAR NO CANAL</div></div><div style="position:absolute;left:${BOTAO?300:300}px;top:${(1300+d).toFixed(1)}px;font-size:110px;opacity:${Math.min(1,k)}">${BOTAO?'👇':'👤'}</div>${BOTAO?'':`<div class=sel style="left:430px;top:1325px;font-size:54px;transform:scale(${k})">link no perfil</div>`}`};
