@@ -20,4 +20,4 @@ const S=[
 {h:'',cena:foto,html:u=>tit+leg(1,u)+sel(u,q(1,'varanda'),'left:80px;top:1330px;font-size:66px','✅ Varanda',-3)+sel(u,q(1,'telhado'),'left:80px;top:1440px;font-size:66px','✅ Telhado',2)+sel(u,q(1,'jardim'),'left:500px;top:1385px;font-size:66px','✅ Jardim',-2)},
 {h:'',cena:u=>cao(2,u,'i'),html:u=>tit+leg(2,u)},
 {h:'',cena:u=>cao(3,u,'j'),html:u=>tit+leg(3,u)+sel(u,q(3,'sete'),'left:80px;top:1400px;font-size:92px;background:#ff3b30;color:#fff','📏 7 cm')},
-{h:'',cena:u=>cao(4,u,'k'),html:u=>tit+leg(4,u)+sel(u,q(4,'leia'),'left:80px;top:1230px;font-size:64px','📏 Leia as medidas',2)+sel(u,q(4,'segue'),'left:80px;top:1350px;font-size:84px;background:#ff7a1a','Segue o canal',-2)+ia}];
+{h:'',cena:u=>cao(4,u,'k'),html:u=>tit+leg(4,u).replace('style="','style="top:1130px;')+sel(u,q(4,'segue'),'left:80px;top:1350px;font-size:84px;background:#ff7a1a','Segue o canal',-2)+ia}];
