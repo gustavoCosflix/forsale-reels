@@ -238,3 +238,9 @@ Vídeo: `posts/fareja-fogos.mp4`.
 > O seu cachorro também se esconde na hora dos fogos? 🐶🎆
 > Feche a janela, ligue a TV, fique por perto e confira o telefone na plaquinha.
 > Manda pra quem tem cachorro.
+
+## O Fareja, parte 3: publicado em 25/12 às 20h30
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7723388240744418567 (com o aviso de IA do TikTok)
+- Instagram: https://www.instagram.com/reel/DhY9vImhBJ7/
+- Facebook: https://www.facebook.com/reel/1700939771660847/
