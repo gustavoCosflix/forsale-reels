@@ -21,7 +21,18 @@ def ad(t,s):
 def pluc(m,g):
     t=np.arange(int(.35*R))/R;return g*(np.sin(2*np.pi*hz(m)*t)+.4*np.sin(4*np.pi*hz(m)*t)+.15*np.sin(6*np.pi*hz(m)*t))*np.exp(-t*11)*np.minimum(1,t*400)
 rng=np.random.default_rng(3);c=0
-while c*4*B<N/R:
+natal=len(sys.argv)>4  # 4º argumento 'natal': refrão de Jingle Bells (1857, domínio público) com guizos
+while natal and c<1:
+    B=60/184;c=1;mel=[(64,1),(64,1),(64,2),(64,1),(64,1),(64,2),(64,1),(67,1),(60,1.5),(62,.5),(64,4),(65,1),(65,1),(65,1.5),(65,.5),(65,1),(64,1),(64,1),(64,.5),(64,.5),(67,1),(67,1),(65,1),(62,1),(60,4)]
+    ac=[48,48,48,48,53,48,55,48];t=0
+    while t*B<N/R:
+        for m,d in mel:ad(t*B,pluc(m+12,.34));t+=d
+    for q in range(int(N/R/B)+1):
+        b=ac[q//4%8];ad(q*B,pluc(b+(0 if q%2==0 else 7)-(12 if q%4==0 else 0),.4))
+        if q%2:
+            for z in(16 if b!=55 else 16,19):ad(q*B,pluc(b+z,.1))
+        k=np.arange(int(.12*R));g=sum(np.sin(2*np.pi*f*k/R) for f in(5200,6350,7480,8900));ad(q*B,.022*g*np.exp(-k/R*32))
+while not natal and c*4*B<N/R:
     b,n=[(36,[60,64,67]),(33,[60,64,69]),(38,[62,65,69]),(31,[59,62,67])][c%4];t0=c*4*B
     for q in range(4):
         ad(t0+q*B,pluc(b+(0 if q%2==0 else 7),.5))

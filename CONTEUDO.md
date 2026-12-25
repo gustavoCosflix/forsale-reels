@@ -208,3 +208,11 @@ Mascote: vira-lata caramelo de bandana laranja, criado com IA. Vídeo: `posts/ti
 > Você já pagou frete mais caro que o produto? Conta aqui 👇
 > Personagem feito com IA.
 > #ia #novelinhas #caramelo #viralata #comprasonline
+
+## O Fareja, parte 2: especial de Natal (TikTok, Instagram e Facebook, 24/12 à noite)
+
+Vídeo: `posts/fareja2.mp4`. Música: Jingle Bells (domínio público), tocada por `gerador/fareja/audio.py`.
+Mudança em relação à parte 1: começa direto na surpresa e termina com pergunta.
+
+> Parte 2 · O Fareja comprou uma mansão de Natal por R$ 20 😂🏠
+> Qual foi a sua pior compra pela internet? Conta aqui 👇
