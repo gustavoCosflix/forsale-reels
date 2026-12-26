@@ -244,3 +244,15 @@ Vídeo: `posts/fareja-fogos.mp4`.
 - TikTok: https://www.tiktok.com/@canalcosflix.26/video/7723388240744418567 (com o aviso de IA do TikTok)
 - Instagram: https://www.instagram.com/reel/DhY9vImhBJ7/
 - Facebook: https://www.facebook.com/reel/1700939771660847/
+
+## "Comprei este drone", versão TikTok (aguardando aprovação, sugestão: segunda, 28/12, às 20h30)
+
+Vídeo: `posts/tiktok-meudrone.mp4`. Marcar como conteúdo promocional da própria marca (`is_brand_organic`); não marcar como IA, porque a filmagem é real.
+
+> Você compraria um drone sem retorno automático? Eu comprei 🚁
+>
+> É muito fácil de movimentar e a câmera é muito boa. Só cuide da bateria e da distância.
+>
+> Segue pra ver os próximos achadinhos. Publicidade.
+>
+> #drone #achadinhos #custobeneficio #comprasonline
