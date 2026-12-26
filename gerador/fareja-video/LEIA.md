@@ -1,7 +1,11 @@
-# Fareja realista (cenas geradas em vídeo)
+# Fareja com movimento de verdade
 
-1. `dog_R0_21.png`: imagem inicial (FLUX klein). É o rosto oficial do Fareja realista.
-2. `enc.py`: transforma os textos de `prompts.json` (precisa de `te/` e `tok/`, do Wan-AI/Wan2.2-TI2V-5B-Diffusers).
-3. `vae.py enc nome imagem 480 832`, depois `gen.py nome x 480 832 81 semente` (modelo Wan2_2-TI2V-5B-Turbo_fp16, de Kijai/WanVideo_comfy), depois `vae.py dec nome saida.mp4`.
-4. Cada cena de 3,4 s leva cerca de 14 minutos em 4 processadores.
-5. `roteiro-fareja-real.js`: coloca legenda e avisos sobre os quadros do vídeo.
+O visual é o do Fareja original (`gerador/fareja/`). O cachorro fotorrealista foi testado e descartado pelo usuário em 26/12.
+
+1. Voz: `tts.py` (Chatterbox multilíngue, licença MIT), com a voz antiga do Fareja como referência.
+2. Movimento: `enc.py` (textos de `prompts.json`), `vae.py enc cena imagem 480 832`, `gen.py cena x 480 832 81 1`, `vae.py dec`. Modelo Wan2_2-TI2V-5B-Turbo_fp16 (Kijai/WanVideo_comfy) e `vae`, `te`, `tok` de Wan-AI/Wan2.2-TI2V-5B-Diffusers.
+3. Boca no tempo da voz: `junta.py` e `junta2.py` seguem a boca quadro a quadro e abrem a mandíbula pelo volume da fala.
+4. Acabamento: `encv.py comp.npy nome 480`, `gen.py nome x 480 832 53 5 0.78`, `vae.py dec nome saida.mp4`. Mistura a boca ao vídeo sem perder o ritmo.
+5. Montagem: `monta.py` e `roteiro-fareja-novo.js`.
+
+Conferir sempre: estampas ou objetos que aparecem do nada no fim da cena (cenas curtas, de 2 s, erram menos).

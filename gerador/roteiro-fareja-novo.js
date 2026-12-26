@@ -1,0 +1,19 @@
+C=[0,9,18];const D_=[{"boca": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.13, 0.55, 0.53, 0.61, 0.61, 0.61, 0.68, 0.64, 0.55, 0.49, 0.51, 0.58, 0.74, 0.65, 0.5, 0.23, 0.03, 0.0, 0.0, 0.0, 0.01, 0.27, 0.49, 0.25, 0.19, 0.16, 0.02, 0.02, 0.25, 1, 1, 0.85, 0.23, 0.23, 0.56, 0.25, 0.33, 0.45, 0.34, 0.21, 0.07, 0.06, 0.56, 0.59, 0.6, 0.41, 0.35, 0.3, 0.63, 0.64, 0.24, 0.12, 0.49, 0.76, 0.64, 0.44, 0.33, 0.26, 0.13, 0.33, 0.3, 0.1, 0.01, 0.01, 0.01, 0.01, 0.0, 0.0, 0.01, 0.34, 0.57, 0.93, 1, 1, 1, 1, 0.62, 0.97, 1, 0.98, 0.69, 0.78, 0.93, 0.5, 0.35, 0.04, 0.08, 0.87, 1, 0.95, 0.97, 0.51, 0.35, 0.44, 0.3, 0.26, 0.17, 0.13, 0.02, 0.01, 0.01, 0.01, 0.01, 0.01, 0.0, 0.0, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.0, 0.0, 0.07, 0.08, 0.1, 0.11, 0.13, 0.13, 0.14, 0.12, 0.13, 0.12, 0.09, 0.05, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "pal": [["Humano,", 0.12], ["os", 0.92], ["fogos", 1.04], ["estão", 1.42], ["chegando!", 1.66], ["E", 2.54], ["eu", 2.6], ["já", 2.72], ["me", 2.86], ["escondi!", 2.96]]}];
+// O Fareja, os fogos (TikTok). C e D_ (tempos, boca, palavras) vêm de audio.py; imagens em gerador/fareja/
+const css=document.createElement('style');css.textContent=`.logo,#prog,.n,#glow,h1{display:none!important}#wipe{visibility:hidden}
+.q{position:absolute;inset:0;overflow:hidden;background:#2a1a12}.q img{position:absolute;inset:0;width:1080px;height:1920px}
+.leg{position:absolute;left:60px;width:960px;top:290px;text-align:center;font-size:112px;font-weight:900;line-height:1.08;letter-spacing:-3px;color:#fff;-webkit-text-stroke:18px #1a0f08;paint-order:stroke fill}
+.leg b{color:#ffa23d}.sel{position:absolute;font-weight:900;border-radius:24px;padding:18px 34px;box-shadow:0 12px 36px #0007;color:#120b07;background:#fff3e8;white-space:nowrap}
+.tit{position:absolute;top:196px;left:0;width:1080px;text-align:center;font-size:40px;font-weight:850;color:#fff;text-shadow:0 2px 10px #000b}
+.ia{position:absolute;left:60px;top:1500px;font-size:28px;font-weight:700;color:#fff;background:#0009;border-radius:14px;padding:8px 18px}`;document.head.append(css);
+const leg=(i,u)=>{const P=D_[i].pal,G_=[];let g=[];for(const p of P){const n=g.concat([p]);if(g.length&&(n.map(x=>x[0]).join(' ').length>14||/[.!?:,]$/.test(g.at(-1)[0]))){G_.push(g);g=[p]}else g=n}G_.push(g);
+ let k=G_.findLastIndex(x=>u>=x[0][1]);if(k<0)return'';const gg=G_[k],s=.8+.2*back((u-gg[0][1])/.18);const at=gg.findLastIndex(x=>u>=x[1]);return `<div class=leg style="transform:scale(${s})">${gg.map((x,j)=>j==at?`<b>${x[0]}</b>`:x[0]).join(' ')}</div>`};
+const boca=(i,u)=>{const b=D_[i].boca,f=Math.round(u*30),g=j=>b[Math.max(0,Math.min(b.length-1,j))];return (g(f-1)+2*g(f)+g(f+1))/4};
+const im=(n,o='')=>`<img decoding=sync src="fareja/${n}.jpg" style="${o}">`;
+// fala: balanço da cabeça + mandíbula em 4 níveis (nome0..nome3, feitos por boca.py)
+const cao=(i,u,n,z0=1.03,z=.02)=>{const m=boca(i,u),e=1.12-.12*out(u/.25),k=Math.min(3,Math.round(m*3.6));return `<div class=q><div style="position:absolute;inset:0;transform-origin:540px 1300px;transform:scale(${((z0+z*u)*e).toFixed(4)}) scaleY(${(1+.012*m).toFixed(4)}) rotate(${(.8*Math.sin(u*5.2)).toFixed(3)}deg)">${im(n+k)}</div></div>`};
+const sel=(u,t0,css_,t,r=-4)=>{const k=back((u-t0)/.3);return k>0?`<div class=sel style="${css_};transform:rotate(${r}deg) scale(${k})">${t}</div>`:''};
+const q=(i,n)=>D_[i].pal.find(p=>p[0].toLowerCase().startsWith(n))[1],ia='<div class=ia>personagem feito com IA</div>',tit='<div class=tit>O FAREJA · os fogos</div>';
+// cenas geradas em vídeo (quadros em gerador/_v/, não versionados)
+const video=(p,n,u)=>`<div class=q><img decoding=sync src="_v/${p}/${String(Math.max(1,Math.min(n,Math.floor(u*30+1e-6)+1))).padStart(4,'0')}.jpg"></div>`;
+const s0={h:'',cena:u=>video('fareja-novo',141,u),html:u=>tit+leg(0,u)+ia},S=[s0,s0]; // o montador pede ao menos duas cenas; só a primeira é usada
