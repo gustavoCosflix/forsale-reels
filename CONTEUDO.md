@@ -238,3 +238,19 @@ Vídeo: `posts/fareja-fogos.mp4`.
 > O seu cachorro também se esconde na hora dos fogos? 🐶🎆
 > Feche a janela, ligue a TV, fique por perto e confira o telefone na plaquinha.
 > Manda pra quem tem cachorro.
+
+## Anúncio do Cosflix Player (Facebook, para turbinar)
+
+Vídeo: `posts/cosflix-anuncio.mp4`. Gerador: `gerador/cosflix/` (voz sintética Piper "faber", CC0; trilha original). O app é só o player: o cliente usa a própria lista, e o anúncio não pode prometer canais, filmes ou séries. Botão do anúncio: WhatsApp.
+
+**Texto principal**
+
+> Sua lista merece um player bonito 👀
+>
+> O Cosflix Player organiza a sua própria lista em um menu simples: ao vivo, filmes e séries, cada um no seu lugar.
+>
+> 💬 Quer conhecer? Chama no WhatsApp.
+>
+> O aplicativo é apenas um player. Não inclui nem fornece canais, filmes, séries ou listas.
+
+**Título:** Conheça o Cosflix Player
