@@ -223,7 +223,12 @@ Vídeo: `posts/fareja3.mp4`. Estilo da parte 1, começando direto na surpresa (c
 > Parte 3 · O Fareja jurou que não comprava mais nada 😂📦
 > Qual é a sua promessa de Ano Novo? Conta aqui 👇
 
-## Comercial do canal do WhatsApp (aprovado, programado para 27/12 às 20h30 nas três redes)
+## Comercial do canal do WhatsApp (publicado em 27/12 às 20h30 nas três redes)
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7724130307959459078
+- Instagram: https://www.instagram.com/reel/DheHNfcs4XW/
+- Facebook: https://www.facebook.com/reel/1729937845391667/
+- Canal na hora da postagem: 6 seguidores
 
 - `posts/comercial-canal-anuncio.mp4`: para anúncio pago (Promover, visitas ao site). A fala diz "toca no botão aqui embaixo"; a parte de baixo da tela fica livre para o botão do TikTok.
 - `posts/comercial-canal-post.mp4`: para post comum. A fala diz "toca no link do meu perfil"; só usar com o link do canal no perfil.

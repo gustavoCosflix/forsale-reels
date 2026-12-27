@@ -6,7 +6,7 @@ Método: `ig-plan` (instagram-agent-skill), adaptado. Meta: segurar mais de 3 se
 |---|---|---|---|---|
 | Sex 25/12 | 20h30 | O Fareja, parte 3: promessas de Ano Novo | história | publicado nas três redes |
 | Sáb 26/12 | - | sem post | - | - |
-| Dom 27/12 | 20h30 | Comercial do canal (`posts/comercial-canal-post.mp4`) (programado nas três redes) | oferta | leva ao canal pelo link do perfil |
+| Dom 27/12 | 20h30 | Comercial do canal (`posts/comercial-canal-post.mp4`) (publicado nas três redes) | oferta | leva ao canal pelo link do perfil |
 | Seg 28/12 | - | sem post: vídeo do drone no TikTok abandonado pelo dono em 27/12 | - | - |
 | Ter 29/12 | 20h30 | O Fareja e os fogos (programado nas três redes) | opinião | tema da virada, fácil de compartilhar |
 | Qui 31/12 | - | sem post | - | - |
