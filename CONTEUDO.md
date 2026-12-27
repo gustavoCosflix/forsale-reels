@@ -245,7 +245,7 @@ Vídeo: `posts/fareja-fogos.mp4`.
 - Instagram: https://www.instagram.com/reel/DhY9vImhBJ7/
 - Facebook: https://www.facebook.com/reel/1700939771660847/
 
-## "Comprei este drone", versão TikTok (aguardando aprovação, sugestão: segunda, 28/12, às 20h30)
+## "Comprei este drone", versão TikTok (ABANDONADO pelo dono em 27/12: não postar)
 
 Vídeo: `posts/tiktok-meudrone.mp4`. Marcar como conteúdo promocional da própria marca (`is_brand_organic`); não marcar como IA, porque a filmagem é real.
 
