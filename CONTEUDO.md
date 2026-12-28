@@ -236,7 +236,11 @@ Vídeo: `posts/fareja3.mp4`. Estilo da parte 1, começando direto na surpresa (c
 > Farejei um canal grátis de achadinhos no WhatsApp 🐶🧡 Vem farejar comigo!
 > Publicidade: o canal contém links de afiliado. Personagem feito com IA.
 
-## O Fareja e os fogos (aprovado, programado para 29/12 às 20h30)
+## O Fareja e os fogos (publicado em 28/12 às 19h55, adiantado a pedido do dono)
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7724491815465848116
+- Instagram: https://www.instagram.com/reel/Dhgnv-RThOl/
+- Facebook: https://www.facebook.com/reel/1574664524721230/
 
 Vídeo: `posts/fareja-fogos.mp4`.
 
