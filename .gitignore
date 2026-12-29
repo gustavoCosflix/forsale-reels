@@ -1,3 +1,4 @@
 gerador/_*.html
 node_modules/
 gerador/_v/
+__pycache__/
