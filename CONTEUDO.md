@@ -236,6 +236,26 @@ Vídeo: `posts/fareja3.mp4`. Estilo da parte 1, começando direto na surpresa (c
 > Farejei um canal grátis de achadinhos no WhatsApp 🐶🧡 Vem farejar comigo!
 > Publicidade: o canal contém links de afiliado. Personagem feito com IA.
 
+## A caixa misteriosa, partes 3 e 4 (30/12, 12h e 20h30)
+
+Parte 3, `posts/caixa-parte3.mp4` (no Instagram e no TikTok; no Facebook, mais o link do canal e a linha de Publicidade):
+
+> Parte 3: a primeira noite do gatinho em casa 😹📦
+>
+> Eu dei a minha cama e ele preferiu a caixa. Seu gato também é assim? Conta aqui 👇
+> Personagem feito com IA.
+>
+> #novelinhas #caramelo #gatinho #ia
+
+Parte 4, `posts/caixa-parte4.mp4`:
+
+> Parte 4: começaram os fogos, e o gatinho estava com mais medo que eu 🎆🐶🐱
+>
+> Nessa virada, fica pertinho do seu bichinho. Manda pra quem tem um 🧡
+> Personagem feito com IA.
+>
+> #novelinhas #anonovo #caramelo #ia
+
 ## A caixa misteriosa, parte 2 (publicada em 29/12 às 20h31)
 
 - TikTok: https://www.tiktok.com/@canalcosflix.26/video/7724872537288510741

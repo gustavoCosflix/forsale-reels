@@ -1,9 +1,9 @@
-# monta uma parte de "A caixa misteriosa": python montar.py <parte 1|2> <voz 1|2|3>
+# monta uma parte de "A caixa misteriosa": python montar.py <parte 1 a 4> <voz 1|2|3>
 # voz em cb/V<voz>_<i>.wav, clipes em wan/v_<cena>.mp4; gera gerador/roteiro-caixa<parte>.js, os quadros e o som
 import sys,os,json,subprocess as sp,wave,difflib,re,unicodedata,cv2,numpy as np
 pt,vz=int(sys.argv[1]),sys.argv[2];SC='/tmp/claude-0/s/170987390195/scratchpad/';G='/home/user/forsale-reels/gerador/';R=44100;TMP=SC+f'caixa/p{pt}v{vz}/';os.makedirs(TMP,exist_ok=True)
-T=["Chegaram as minhas compras! Mas tem uma caixa a mais.","Essa aqui não tem nome. E tem um cheiro estranho.","Eu não queria abrir. Mas aí, ela se mexeu!","Eu abri bem devagarinho. E dois olhos olharam pra mim.","Olha só, era um gatinho! Bem pequenininho, e com frio.","Eu enrolei ele na minha coberta.","No fundo da caixa tinha um bilhete: cuida dele pra mim.","Humano, a gente pode ficar com ele?"]
-CL=(os.environ.get('CENAS') or 'a1 a2 a3b a4 b1 b2 b3 b4').split();ids=range(4*(pt-1),4*pt);FIM=2.0 if pt==1 else 2.6
+T=["Chegaram as minhas compras! Mas tem uma caixa a mais.","Essa aqui não tem nome. E tem um cheiro estranho.","Eu não queria abrir. Mas aí, ela se mexeu!","Eu abri bem devagarinho. E dois olhos olharam pra mim.","Olha só, era um gatinho! Bem pequenininho, e com frio.","Eu enrolei ele na minha coberta.","No fundo da caixa tinha um bilhete: cuida dele pra mim.","Humano, a gente pode ficar com ele?","Três da manhã. E ele acordado, me olhando!","Eu dei a minha cama pra ele. Ele preferiu a caixa!","Aí ele derrubou o vaso, e ficou olhando pra mim.","Agora ele dormiu na minha pata. E eu não posso me mexer!","Começaram os fogos. E eu morro de medo!","Mas o gatinho estava com mais medo que eu.","Aí eu esqueci o meu medo, e abracei ele.","Nessa virada, fica pertinho do seu bichinho."]
+CL=(os.environ.get('CENAS') or 'a1 a2 a3b a4 b1 b2 b3 b4 c1 c2 c3 c4 d1 d2 d3 d4').split();ids=range(4*(pt-1),4*pt);FIM=2.0 if pt==1 else 2.6
 limpa='silenceremove=start_periods=1:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse,highpass=f=85,equalizer=f=300:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1:g=3,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3,loudnorm=I=-15:TP=-2'
 def le(f):
     w=wave.open(f);return np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(float)/32768
@@ -69,7 +69,7 @@ for n,i in enumerate(ids):
         z=meio(fr,j/30*vel*24);w=round(z.shape[1]*1920/z.shape[0]);z=cv2.resize(z,(w,1920),interpolation=cv2.INTER_LANCZOS4);e=(w-1080)//2;z=z[:,e:e+1080]
         z=cv2.addWeighted(z,1.45,cv2.GaussianBlur(z,(0,0),2.4),-.45,0);tot+=1;cv2.imwrite(f'{D}/{tot:04d}.jpg',z,[1,94])
 f=open(G+'fareja/fogos.js').read();f=f[f.index('const css'):f.index('const S=[')].replace('O FAREJA · os fogos',f'A CAIXA MISTERIOSA · parte {pt}')
-cta="Parte 2<br><b>hoje à noite</b>" if pt==1 else "Qual o nome dele?<br><b>Comenta aqui!</b>"
+cta=["Parte 2<br><b>hoje à noite</b>","Qual o nome dele?<br><b>Comenta aqui!</b>","Já aconteceu<br><b>com você?</b>","Manda pra quem<br><b>tem um bichinho</b>"][pt-1]
 f+=f"""const I_={json.dumps(ini)},N_={tot};
 const cta=u=>{{const k=back((u-D_[3].fim-.15)/.3);return k>0?`<div class=leg style="font-size:96px;transform:scale(${{k}})">{cta}</div>`:''}};
 const S=[0,1,2,3].map(i=>({{h:'',cena:u=>`<div class=q><img decoding=sync src="_v/caixa{pt}/${{String(Math.max(1,Math.min(N_,I_[i]+Math.floor(u*30+1e-6)+1))).padStart(4,'0')}}.jpg"></div>`,html:u=>tit+(i==3&&u>D_[3].fim+.15?cta(u):leg(i,u))+ia}}));
