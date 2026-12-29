@@ -2,7 +2,7 @@
 # voz em cb/V<voz>_<i>.wav, clipes em wan/v_<cena>.mp4; gera gerador/roteiro-caixa<parte>.js, os quadros e o som
 import sys,os,json,subprocess as sp,wave,difflib,re,unicodedata,cv2,numpy as np
 pt,vz=int(sys.argv[1]),sys.argv[2];SC='/tmp/claude-0/s/170987390195/scratchpad/';G='/home/user/forsale-reels/gerador/';R=44100;TMP=SC+f'caixa/p{pt}v{vz}/';os.makedirs(TMP,exist_ok=True)
-T=["Chegaram as minhas compras! Mas tem uma caixa a mais.","Essa aqui não tem nome. E tem um cheiro estranho.","Eu não queria abrir. Mas aí, ela se mexeu!","Eu abri bem devagarinho. E dois olhos olharam pra mim.","Era um gatinho! Bem pequenininho, e com frio.","Eu enrolei ele na minha coberta.","No fundo da caixa tinha um bilhete: cuida dele pra mim.","Humano, a gente pode ficar com ele?"]
+T=["Chegaram as minhas compras! Mas tem uma caixa a mais.","Essa aqui não tem nome. E tem um cheiro estranho.","Eu não queria abrir. Mas aí, ela se mexeu!","Eu abri bem devagarinho. E dois olhos olharam pra mim.","Olha só, era um gatinho! Bem pequenininho, e com frio.","Eu enrolei ele na minha coberta.","No fundo da caixa tinha um bilhete: cuida dele pra mim.","Humano, a gente pode ficar com ele?"]
 CL=(os.environ.get('CENAS') or 'a1 a2 a3b a4 b1 b2 b3 b4').split();ids=range(4*(pt-1),4*pt);FIM=2.0 if pt==1 else 2.6
 limpa='silenceremove=start_periods=1:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse,highpass=f=85,equalizer=f=300:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1:g=3,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3,loudnorm=I=-15:TP=-2'
 def le(f):
@@ -14,9 +14,10 @@ o=sp.run([SC+'ia/v/bin/python','tr.py']+fs,capture_output=True,text=True,cwd=SC+
 nz=lambda s:re.sub(r'\W','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
 C=[0];cen=[];V=[]
 for n,i in enumerate(ids):
-    a=le(fs[n]);ini=.2;L=len(a)/R;d=round((ini+L+(FIM if n==3 else .4))*30)/30
+    ou=re.findall(r"\(['\"](.*?)['\"], ([\d.]+), ([\d.]+), ([\d.]+)\)",re.sub(r'np\.float64\(([\d.]+)\)',r'\1',o[n]));ou=[(x[0],float(x[1]),float(x[2]),float(x[3])) for x in ou]
+    a=le(fs[n]);a=a[:int((ou[-1][2]+.28)*R)].copy();q=min(len(a),int(.08*R));a[-q:]*=np.linspace(1,0,q);ini=.2;L=len(a)/R;d=round((ini+L+(FIM if n==3 else .4))*30)/30
     s=np.zeros(int(round(d*R)));s[int(ini*R):int(ini*R)+len(a)]=a
-    ou=re.findall(r"\(['\"](.*?)['\"], ([\d.]+), ([\d.]+), ([\d.]+)\)",re.sub(r'np\.float64\(([\d.]+)\)',r'\1',o[n]));ou=[(x[0],float(x[1]),float(x[2]),float(x[3])) for x in ou];ws=T[i].split()
+    ws=T[i].split()
     print(i,round(L,2),' '.join(x[0] for x in ou),'| conf',round(np.mean([x[3] for x in ou]),2))
     t=[None]*len(ws)
     for tag,i1,i2,j1,j2 in difflib.SequenceMatcher(None,[nz(w) for w in ws],[nz(x[0]) for x in ou],autojunk=False).get_opcodes():
@@ -68,9 +69,9 @@ for n,i in enumerate(ids):
         z=meio(fr,j/30*vel*24);w=round(z.shape[1]*1920/z.shape[0]);z=cv2.resize(z,(w,1920),interpolation=cv2.INTER_LANCZOS4);e=(w-1080)//2;z=z[:,e:e+1080]
         z=cv2.addWeighted(z,1.45,cv2.GaussianBlur(z,(0,0),2.4),-.45,0);tot+=1;cv2.imwrite(f'{D}/{tot:04d}.jpg',z,[1,94])
 f=open(G+'fareja/fogos.js').read();f=f[f.index('const css'):f.index('const S=[')].replace('O FAREJA · os fogos',f'A CAIXA MISTERIOSA · parte {pt}')
-cta="Parte 2<br><b>hoje à noite</b>" if pt==1 else "Que nome a gente<br>dá pra ele?<br><b>Comenta aqui!</b>"
+cta="Parte 2<br><b>hoje à noite</b>" if pt==1 else "Qual o nome dele?<br><b>Comenta aqui!</b>"
 f+=f"""const I_={json.dumps(ini)},N_={tot};
-const cta=u=>{{const k=back((u-D_[3].fim-.15)/.3);return k>0?`<div class=leg style="font-size:104px;transform:scale(${{k}})">{cta}</div>`:''}};
+const cta=u=>{{const k=back((u-D_[3].fim-.15)/.3);return k>0?`<div class=leg style="font-size:96px;transform:scale(${{k}})">{cta}</div>`:''}};
 const S=[0,1,2,3].map(i=>({{h:'',cena:u=>`<div class=q><img decoding=sync src="_v/caixa{pt}/${{String(Math.max(1,Math.min(N_,I_[i]+Math.floor(u*30+1e-6)+1))).padStart(4,'0')}}.jpg"></div>`,html:u=>tit+(i==3&&u>D_[3].fim+.15?cta(u):leg(i,u))+ia}}));
 """
 open(G+f'roteiro-caixa{pt}.js','w').write('C='+json.dumps(C)+';const D_='+json.dumps(cen,ensure_ascii=False)+';\n// A caixa misteriosa; gerado por gerador/fareja-video/caixa/montar.py\n'+f);print('total',C[-1],tot)
