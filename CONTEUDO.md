@@ -236,6 +236,14 @@ Vídeo: `posts/fareja3.mp4`. Estilo da parte 1, começando direto na surpresa (c
 > Farejei um canal grátis de achadinhos no WhatsApp 🐶🧡 Vem farejar comigo!
 > Publicidade: o canal contém links de afiliado. Personagem feito com IA.
 
+## A caixa misteriosa, parte 1 (publicada em 29/12 às 13h55)
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7724770306711112967
+- Instagram: https://www.instagram.com/reel/Dhijb_0wOrI/
+- Facebook: https://www.facebook.com/reel/1907396107205455/
+
+Vídeo: `posts/caixa-parte1.mp4`. Parte 2 (`posts/caixa-parte2.mp4`): marcada para 29/12 às 20h30.
+
 ## O Fareja e os fogos (publicado em 28/12 às 19h55, adiantado a pedido do dono)
 
 - TikTok: https://www.tiktok.com/@canalcosflix.26/video/7724491815465848116
