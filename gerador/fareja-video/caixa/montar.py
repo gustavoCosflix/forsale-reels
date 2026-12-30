@@ -66,10 +66,10 @@ for n,i in enumerate(ids):
         fr.append(z)
     q=round((C[n+1]-C[n])*30);dur=len(fr)/24;vel=min(1,dur/(q/30));print(k,'velocidade',round(vel,2),'duração',round(q/30,2));ini.append(tot)
     for j in range(q):
-        z=meio(fr,j/30*vel*24);w=round(z.shape[1]*1920/z.shape[0]);z=cv2.resize(z,(w,1920),interpolation=cv2.INTER_LANCZOS4);e=(w-1080)//2;z=z[:,e:e+1080]
+        z=fr[min(len(fr)-1,round(j/30*vel*24))] if k=='p4c' else meio(fr,j/30*vel*24);w=round(z.shape[1]*1920/z.shape[0]);z=cv2.resize(z,(w,1920),interpolation=cv2.INTER_LANCZOS4);e=(w-1080)//2;z=z[:,e:e+1080]
         z=cv2.addWeighted(z,1.45,cv2.GaussianBlur(z,(0,0),2.4),-.45,0);tot+=1;cv2.imwrite(f'{D}/{tot:04d}.jpg',z,[1,94])
-f=open(G+'fareja/fogos.js').read();f=f[f.index('const css'):f.index('const S=[')].replace('O FAREJA · os fogos','O FAREJA · achadinho de verão' if pt==7 else f'A CAIXA MISTERIOSA · parte {pt}')
-if pt==7:f=f.replace('personagem feito com IA','personagem feito com IA · link de afiliado')
+f=open(G+'fareja/fogos.js').read();f=f[f.index('const css'):f.index('const S=[')].replace('O FAREJA · os fogos','O FAREJA · publicidade' if pt==7 else f'A CAIXA MISTERIOSA · parte {pt}')
+f=f.replace("'<div class=ia>personagem feito com IA</div>'","''") # sem faixa no meio da tela (pedido do dono, 30/12); os avisos vão na legenda e no selo de IA
 cta=["Parte 2<br><b>hoje à noite</b>","Qual o nome dele?<br><b>Comenta aqui!</b>","Já aconteceu<br><b>com você?</b>","Manda pra quem<br><b>tem um bichinho</b>","Qual a sua meta?<br><b>Comenta aqui!</b>","Segue a gente<br><b>em 2027!</b>","O link tá<br><b>na legenda!</b>"][pt-1]
 f+=f"""const I_={json.dumps(ini)},N_={tot};
 const cta=u=>{{const k=back((u-D_[{E}].fim-.15)/.3);return k>0?`<div class=leg style="font-size:96px;transform:scale(${{k}})">{cta}</div>`:''}};

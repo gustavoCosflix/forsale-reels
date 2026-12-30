@@ -13,7 +13,7 @@ const im=(n,o='')=>`<img decoding=sync src="fareja/${n}.jpg" style="${o}">`;
 // fala: balanço da cabeça + mandíbula em 4 níveis (nome0..nome3, feitos por boca.py)
 const cao=(i,u,n,z0=1.03,z=.02)=>{const m=boca(i,u),e=1.12-.12*out(u/.25),k=Math.min(3,Math.round(m*3.6));return `<div class=q><div style="position:absolute;inset:0;transform-origin:540px 1300px;transform:scale(${((z0+z*u)*e).toFixed(4)}) scaleY(${(1+.012*m).toFixed(4)}) rotate(${(.8*Math.sin(u*5.2)).toFixed(3)}deg)">${im(n+k)}</div></div>`};
 const sel=(u,t0,css_,t,r=-4)=>{const k=back((u-t0)/.3);return k>0?`<div class=sel style="${css_};transform:rotate(${r}deg) scale(${k})">${t}</div>`:''};
-const q=(i,n)=>D_[i].pal.find(p=>p[0].toLowerCase().startsWith(n))[1],ia='<div class=ia>personagem feito com IA</div>',tit='<div class=tit>A CAIXA MISTERIOSA · parte 5</div>';
+const q=(i,n)=>D_[i].pal.find(p=>p[0].toLowerCase().startsWith(n))[1],ia='',tit='<div class=tit>A CAIXA MISTERIOSA · parte 5</div>';
 const I_=[0, 104, 209, 295],N_=482;
 const cta=u=>{const k=back((u-D_[3].fim-.15)/.3);return k>0?`<div class=leg style="font-size:96px;transform:scale(${k})">Qual a sua meta?<br><b>Comenta aqui!</b></div>`:''};
 const S=[0, 1, 2, 3].map(i=>({h:'',cena:u=>`<div class=q><img decoding=sync src="_v/caixa5/${String(Math.max(1,Math.min(N_,I_[i]+Math.floor(u*30+1e-6)+1))).padStart(4,'0')}.jpg"></div>`,html:u=>tit+(i==3&&u>D_[3].fim+.15?cta(u):leg(i,u))+ia}));

@@ -266,7 +266,7 @@ Parte 4, `posts/caixa-parte4.mp4`:
 
 Vídeo: `posts/piscina.mp4`. Produto e fotos enviados pelo dono. Sem medida e sem preço, porque o anúncio não abre daqui e o modelo tem vários tamanhos.
 
-> O Fareja estava derretendo de calor, até chegar essa caixa gigante 🐶💦
+> Publicidade · O Fareja estava derretendo de calor, até chegar essa caixa gigante 🐶💦
 >
 > Piscina Bestway Steel Pro Max. No kit: bomba, filtro, escada, forro e capa.
 >
