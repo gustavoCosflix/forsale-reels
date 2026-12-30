@@ -253,6 +253,12 @@ Parte 3, `posts/caixa-parte3.mp4` (no Instagram e no TikTok; no Facebook, mais o
 >
 > #novelinhas #caramelo #gatinho #ia
 
+Parte 4 publicada em 30/12 às 20h31:
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7725243628297243905
+- Instagram: https://www.instagram.com/reel/Dhl1taPBVQG/
+- Facebook: https://www.facebook.com/reel/1680783327183532/
+
 Parte 4, `posts/caixa-parte4.mp4`:
 
 > Parte 4: começaram os fogos, e o gatinho estava com mais medo que eu 🎆🐶🐱
