@@ -262,7 +262,10 @@ Parte 4, `posts/caixa-parte4.mp4`:
 >
 > #novelinhas #anonovo #caramelo #ia
 
-## Propaganda: o Fareja e a piscina (30/12, 17h, Instagram e Facebook)
+## Propaganda: o Fareja e a piscina (publicada em 30/12 às 17h01, Instagram e Facebook)
+
+- Instagram: https://www.instagram.com/reel/DhldkfjRS4L/
+- Facebook: https://www.facebook.com/reel/1922362628766093/
 
 Vídeo: `posts/piscina.mp4`. Produto e fotos enviados pelo dono. Sem medida e sem preço, porque o anúncio não abre daqui e o modelo tem vários tamanhos.
 
