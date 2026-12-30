@@ -3,7 +3,7 @@
 import sys,os,json,subprocess as sp,wave,difflib,re,unicodedata,cv2,numpy as np
 pt,vz=int(sys.argv[1]),sys.argv[2];SC='/tmp/claude-0/s/170987390195/scratchpad/';G='/home/user/forsale-reels/gerador/';R=44100;TMP=SC+f'caixa/p{pt}v{vz}/';os.makedirs(TMP,exist_ok=True)
 T=["Chegaram as minhas compras! Mas tem uma caixa a mais.","Essa aqui não tem nome. E tem um cheiro estranho.","Eu não queria abrir. Mas aí, ela se mexeu!","Eu abri bem devagarinho. E dois olhos olharam pra mim.","Olha só, era um gatinho! Bem pequenininho, e com frio.","Eu enrolei ele na minha coberta.","No fundo da caixa tinha um bilhete: cuida dele pra mim.","Humano, a gente pode ficar com ele?","Três da manhã. E ele acordado, me olhando!","Eu dei a minha cama pra ele. Ele preferiu a caixa!","Aí ele derrubou o vaso, e ficou olhando pra mim.","Agora ele dormiu na minha pata. E eu não posso me mexer!","Começaram os fogos. E eu morro de medo!","Mas o gatinho estava com mais medo que eu.","Aí eu esqueci o meu medo, e abracei ele.","Nessa virada, fica pertinho do seu bichinho."]
-CL=(os.environ.get('CENAS') or 'a1 a2 a3b a4 b1 b2 b3 b4 c1 c2 c3 c4 d1 d2 d3 d4').split();ids=range(4*(pt-1),4*pt);FIM=2.0 if pt==1 else 2.6
+CL=(os.environ.get('CENAS') or 'a1 a2 a3b a4 b1 b2 b3 b4 c1 c2 c3p c4 d1 d2 d3 d4').split();ids=range(4*(pt-1),4*pt);FIM=2.0 if pt==1 else 2.6
 limpa='silenceremove=start_periods=1:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse,highpass=f=85,equalizer=f=300:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1:g=3,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3,loudnorm=I=-15:TP=-2'
 def le(f):
     w=wave.open(f);return np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(float)/32768
