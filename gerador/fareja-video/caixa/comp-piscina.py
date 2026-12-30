@@ -44,16 +44,18 @@ if k=='p4':
         cards.append((cv2.cvtColor(np.array(c),cv2.COLOR_RGB2BGR),np.array(a),75+n%2*480,490+n//2*400,t))
 def back(u):u=min(1,max(0,u));return 1+2.7*(u-1)**3+1.7*(u-1)**2
 def chave(z):
-    z=z.astype(np.float32);b,gg,r=cv2.split(z);x=gg-np.maximum(r,b);a=1-np.clip((x-18)/70,0,1);a=cv2.GaussianBlur(a,(0,0),.7);a=np.clip((a-.25)/.7,0,1)
+    z=z.astype(np.float32);b,gg,r=cv2.split(z);x=gg-np.maximum(r,b);a=1-np.clip((x-95)/85,0,1);a=cv2.GaussianBlur(a,(0,0),.7);a=np.clip((a-.25)/.7,0,1)
+    v=(x>165).astype(np.uint8);_,lb,st,_=cv2.connectedComponentsWithStats(v);v=(st[:,4]>300)[lb]&(lb>0) # fundo de verdade; reflexo verde no corpo não vira buraco
+    a=np.where(cv2.distanceTransform((~v).astype(np.uint8),cv2.DIST_L2,5)>5,1,a).astype(np.float32)
     z[...,1]=np.minimum(gg,np.maximum(r,b)*.5+np.maximum(np.minimum(r,b),(r+b)/2)*.5+4);return z,a*255
-pos={'p3':(900,300,1810),'p4':(740,520,1850),'p5':(860,310,1820)}[k] # altura do quadro do cão, centro x, y dos pés
+pos={'p3':(900,259,1810),'p4':(740,520,1850),'p5':(860,310,1820)}[k] # altura do quadro do cão, centro x, y dos pés
 def quadro(z,t):
     F=base.copy()
     for c,a,x,y,t0 in cards:
         s=back((t-t0)/.3)
         if s<=.05:continue
         c2=cv2.resize(c,None,fx=s,fy=s,interpolation=cv2.INTER_AREA);a2=cv2.resize(a,(c2.shape[1],c2.shape[0]));poe(F,c2,a2,x+225-c2.shape[1]//2,y+185-c2.shape[0]//2)
-    H,cx,pe=pos;z=cv2.resize(z,(round(z.shape[1]*H/z.shape[0]),H),interpolation=L if H>z.shape[0] else cv2.INTER_AREA);z,a=chave(z)
+    H,cx,pe=pos;z=z[:,::-1] if k=='p3' else z;z=cv2.resize(z,(round(z.shape[1]*H/z.shape[0]),H),interpolation=L if H>z.shape[0] else cv2.INTER_AREA);z,a=chave(z)
     ys=np.where(a.max(1)>128)[0];y=pe-pb if (pb:=globals().setdefault('PB',int(ys.max()))) else 0
     sombra(F,cx,pe-22,210 if k!='p4' else 300,26,.45);poe(F,z,a,cx-z.shape[1]//2,y);return np.clip(F,0,255).astype(np.uint8)
 if teste:cv2.imwrite(S+f'pisc/t_{k}.png',quadro(cv2.imread(S+f'wan/q_{k}.png'),9))
