@@ -256,6 +256,24 @@ Parte 4, `posts/caixa-parte4.mp4`:
 >
 > #novelinhas #anonovo #caramelo #ia
 
+## Propaganda: o Fareja e a piscina (30/12, 17h, Instagram e Facebook)
+
+Vídeo: `posts/piscina.mp4`. Produto e fotos enviados pelo dono. Sem medida e sem preço, porque o anúncio não abre daqui e o modelo tem vários tamanhos.
+
+> O Fareja estava derretendo de calor, até chegar essa caixa gigante 🐶💦
+>
+> Piscina Bestway Steel Pro Max. No kit: bomba, filtro, escada, forro e capa.
+>
+> 🛒 Link de compra: https://s.shopee.com.br/5LEe1OnHn6
+> Confira o tamanho, o preço e o que vem no kit na página antes de comprar.
+>
+> ⚠️ Criança e bichinho na piscina, só com adulto por perto.
+> Link de afiliado: se você compra por ele, a gente ganha uma comissão. Personagem feito com IA.
+>
+> #publi #piscina #verao #achadinhos
+
+No Facebook, também: Mais achadinhos no nosso canal: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+
 ## A caixa misteriosa, partes 5 e 6 (31/12, 12h e 20h30)
 
 Parte 5, `posts/caixa-parte5.mp4`:

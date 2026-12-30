@@ -1,9 +1,9 @@
-# monta uma parte de "A caixa misteriosa": python montar.py <parte 1 a 6> <voz 1|2|3>
+# monta uma parte de "A caixa misteriosa": python montar.py <parte 1 a 6, ou 7 = propaganda da piscina> <voz 1|2|3>
 # voz em cb/V<voz>_<i>.wav, clipes em wan/v_<cena>.mp4; gera gerador/roteiro-caixa<parte>.js, os quadros e o som
 import sys,os,json,subprocess as sp,wave,difflib,re,unicodedata,cv2,numpy as np
 pt,vz=int(sys.argv[1]),sys.argv[2];SC='/tmp/claude-0/s/170987390195/scratchpad/';G='/home/user/forsale-reels/gerador/';R=44100;TMP=SC+f'caixa/p{pt}v{vz}/';os.makedirs(TMP,exist_ok=True)
-T=["Chegaram as minhas compras! Mas tem uma caixa a mais.","Essa aqui não tem nome. E tem um cheiro estranho.","Eu não queria abrir. Mas aí, ela se mexeu!","Eu abri bem devagarinho. E dois olhos olharam pra mim.","Olha só, era um gatinho! Bem pequenininho, e com frio.","Eu enrolei ele na minha coberta.","No fundo da caixa tinha um bilhete: cuida dele pra mim.","Humano, a gente pode ficar com ele?","Três da manhã. E ele acordado, me olhando!","Eu dei a minha cama pra ele. Ele preferiu a caixa!","Aí ele derrubou o vaso, e ficou olhando pra mim.","Agora ele dormiu na minha pata. E eu não posso me mexer!","Começaram os fogos. E eu morro de medo!","Mas o gatinho estava com mais medo que eu.","Aí eu esqueci o meu medo, e abracei ele.","Nessa virada, fica pertinho do seu bichinho.","Último dia do ano. E o gatinho fez uma lista de metas!","Meta número um: derrubar tudo da mesa.","Meta número dois: dormir na minha cabeça.","E a meta número três: ficar com a gente pra sempre.","Falta pouco pra virada! E a gente já está pronto.","Esse ano, eu ganhei o melhor presente.","Ele chegou numa caixa sem nome. E virou a minha família.","Feliz Ano Novo! De mim, e do gatinho."]
-CL=(os.environ.get('CENAS') or 'a1 a2 a3b a4 b1 b2 b3 b4 c1p c2 c3p c4 d1 d2 d3 d4 e1 e2 e3 e4 f1 f2 f3 f4').split();ids=range(4*(pt-1),4*pt);FIM=2.0 if pt==1 else 2.6
+T=["Chegaram as minhas compras! Mas tem uma caixa a mais.","Essa aqui não tem nome. E tem um cheiro estranho.","Eu não queria abrir. Mas aí, ela se mexeu!","Eu abri bem devagarinho. E dois olhos olharam pra mim.","Olha só, era um gatinho! Bem pequenininho, e com frio.","Eu enrolei ele na minha coberta.","No fundo da caixa tinha um bilhete: cuida dele pra mim.","Humano, a gente pode ficar com ele?","Três da manhã. E ele acordado, me olhando!","Eu dei a minha cama pra ele. Ele preferiu a caixa!","Aí ele derrubou o vaso, e ficou olhando pra mim.","Agora ele dormiu na minha pata. E eu não posso me mexer!","Começaram os fogos. E eu morro de medo!","Mas o gatinho estava com mais medo que eu.","Aí eu esqueci o meu medo, e abracei ele.","Nessa virada, fica pertinho do seu bichinho.","Último dia do ano. E o gatinho fez uma lista de metas!","Meta número um: derrubar tudo da mesa.","Meta número dois: dormir na minha cabeça.","E a meta número três: ficar com a gente pra sempre.","Falta pouco pra virada! E a gente já está pronto.","Esse ano, eu ganhei o melhor presente.","Ele chegou numa caixa sem nome. E virou a minha família.","Feliz Ano Novo! De mim, e do gatinho.","Que calor é esse? Eu já estou derretendo!","Aí chegou uma caixa gigante! E dessa vez, não era gatinho!","Era uma piscina! Olha que linda!","E vem com bomba, filtro, escada e capa!","Humano, enche logo! Eu já estou de boia!"]
+CL=(os.environ.get('CENAS') or 'a1 a2 a3b a4 b1 b2 b3 b4 c1p c2 c3p c4 d1 d2 d3 d4 e1 e2 e3 e4 f1 f2 f3 f4 p1 p2 p3c p4c p5c').split();ids=range(24,29) if pt==7 else range(4*(pt-1),4*pt);E=len(ids)-1;FIM=2.0 if pt==1 else 2.6
 limpa='silenceremove=start_periods=1:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse,highpass=f=85,equalizer=f=300:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1:g=3,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3,loudnorm=I=-15:TP=-2'
 def le(f):
     w=wave.open(f);return np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(float)/32768
@@ -15,7 +15,7 @@ nz=lambda s:re.sub(r'\W','',unicodedata.normalize('NFD',s.lower()).encode('ascii
 C=[0];cen=[];V=[]
 for n,i in enumerate(ids):
     ou=re.findall(r"\(['\"](.*?)['\"], ([\d.]+), ([\d.]+), ([\d.]+)\)",re.sub(r'np\.float64\(([\d.]+)\)',r'\1',o[n]));ou=[(x[0],float(x[1]),float(x[2]),float(x[3])) for x in ou]
-    a=le(fs[n]);a=a[:int((ou[-1][2]+.28)*R)].copy();q=min(len(a),int(.08*R));a[-q:]*=np.linspace(1,0,q);ini=.2;L=len(a)/R;d=round((ini+L+(FIM if n==3 else .4))*30)/30
+    a=le(fs[n]);a=a[:int((ou[-1][2]+.28)*R)].copy();q=min(len(a),int(.08*R));a[-q:]*=np.linspace(1,0,q);ini=.2;L=len(a)/R;d=round((ini+L+(FIM if n==E else .4))*30)/30
     s=np.zeros(int(round(d*R)));s[int(ini*R):int(ini*R)+len(a)]=a
     ws=T[i].split()
     print(i,round(L,2),' '.join(x[0] for x in ou),'| conf',round(np.mean([x[3] for x in ou]),2))
@@ -68,10 +68,11 @@ for n,i in enumerate(ids):
     for j in range(q):
         z=meio(fr,j/30*vel*24);w=round(z.shape[1]*1920/z.shape[0]);z=cv2.resize(z,(w,1920),interpolation=cv2.INTER_LANCZOS4);e=(w-1080)//2;z=z[:,e:e+1080]
         z=cv2.addWeighted(z,1.45,cv2.GaussianBlur(z,(0,0),2.4),-.45,0);tot+=1;cv2.imwrite(f'{D}/{tot:04d}.jpg',z,[1,94])
-f=open(G+'fareja/fogos.js').read();f=f[f.index('const css'):f.index('const S=[')].replace('O FAREJA · os fogos',f'A CAIXA MISTERIOSA · parte {pt}')
-cta=["Parte 2<br><b>hoje à noite</b>","Qual o nome dele?<br><b>Comenta aqui!</b>","Já aconteceu<br><b>com você?</b>","Manda pra quem<br><b>tem um bichinho</b>","Qual a sua meta?<br><b>Comenta aqui!</b>","Segue a gente<br><b>em 2027!</b>"][pt-1]
+f=open(G+'fareja/fogos.js').read();f=f[f.index('const css'):f.index('const S=[')].replace('O FAREJA · os fogos','O FAREJA · achadinho de verão' if pt==7 else f'A CAIXA MISTERIOSA · parte {pt}')
+if pt==7:f=f.replace('personagem feito com IA','personagem feito com IA · link de afiliado')
+cta=["Parte 2<br><b>hoje à noite</b>","Qual o nome dele?<br><b>Comenta aqui!</b>","Já aconteceu<br><b>com você?</b>","Manda pra quem<br><b>tem um bichinho</b>","Qual a sua meta?<br><b>Comenta aqui!</b>","Segue a gente<br><b>em 2027!</b>","O link tá<br><b>na legenda!</b>"][pt-1]
 f+=f"""const I_={json.dumps(ini)},N_={tot};
-const cta=u=>{{const k=back((u-D_[3].fim-.15)/.3);return k>0?`<div class=leg style="font-size:96px;transform:scale(${{k}})">{cta}</div>`:''}};
-const S=[0,1,2,3].map(i=>({{h:'',cena:u=>`<div class=q><img decoding=sync src="_v/caixa{pt}/${{String(Math.max(1,Math.min(N_,I_[i]+Math.floor(u*30+1e-6)+1))).padStart(4,'0')}}.jpg"></div>`,html:u=>tit+(i==3&&u>D_[3].fim+.15?cta(u):leg(i,u))+ia}}));
+const cta=u=>{{const k=back((u-D_[{E}].fim-.15)/.3);return k>0?`<div class=leg style="font-size:96px;transform:scale(${{k}})">{cta}</div>`:''}};
+const S={list(range(E+1))}.map(i=>({{h:'',cena:u=>`<div class=q><img decoding=sync src="_v/caixa{pt}/${{String(Math.max(1,Math.min(N_,I_[i]+Math.floor(u*30+1e-6)+1))).padStart(4,'0')}}.jpg"></div>`,html:u=>tit+(i=={E}&&u>D_[{E}].fim+.15?cta(u):leg(i,u))+ia}}));
 """
 open(G+f'roteiro-caixa{pt}.js','w').write('C='+json.dumps(C)+';const D_='+json.dumps(cen,ensure_ascii=False)+';\n// A caixa misteriosa; gerado por gerador/fareja-video/caixa/montar.py\n'+f);print('total',C[-1],tot)
