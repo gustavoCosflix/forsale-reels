@@ -10,7 +10,7 @@ Método: `ig-plan` (instagram-agent-skill), adaptado. Meta: segurar mais de 3 se
 | Seg 28/12 | 19h55 | O Fareja e os fogos (publicado nas três redes) | opinião | tema da virada |
 | Ter 29/12 | 13h55 e 20h31 | A caixa misteriosa, partes 1 e 2 (publicadas nas três redes) | história | o final puxa comentário |
 | Qua 30/12 | 12h e 20h30 | A caixa misteriosa, parte 3 (a primeira noite) e parte 4 (os fogos) | história | humor e virada, para mandar a quem tem bicho |
-| Qui 31/12 | - | sem post | - | - |
+| Qui 31/12 | 12h e 20h30 | A caixa misteriosa, parte 5 (as metas do gatinho) e parte 6 (Feliz Ano Novo) | história | metas puxam comentário; a virada convida a seguir |
 | Sex 01/01 | 20h30 | O Fareja: 3 coisas para olhar antes de comprar | ensina | começo de ano, para salvar |
 
 ## O Fareja e os fogos (rascunho)

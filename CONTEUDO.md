@@ -256,6 +256,28 @@ Parte 4, `posts/caixa-parte4.mp4`:
 >
 > #novelinhas #anonovo #caramelo #ia
 
+## A caixa misteriosa, partes 5 e 6 (31/12, 12h e 20h30)
+
+Parte 5, `posts/caixa-parte5.mp4`:
+
+> Parte 5: o gatinho fez a lista de metas dele pra 2027 📝🐱🐶
+>
+> E a sua, qual é? Conta aqui nos comentários 🧡
+> Personagem feito com IA.
+>
+> #novelinhas #anonovo #caramelo #ia
+
+Parte 6, `posts/caixa-parte6.mp4`:
+
+> Parte 6: ele chegou numa caixa sem nome, e virou família 🧡🎆
+>
+> Feliz Ano Novo! Segue a gente pra ver o que esses dois vão aprontar em 2027.
+> Personagem feito com IA.
+>
+> #novelinhas #anonovo #caramelo #ia
+
+No Facebook, com o link do canal: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+
 ## A caixa misteriosa, parte 2 (publicada em 29/12 às 20h31)
 
 - TikTok: https://www.tiktok.com/@canalcosflix.26/video/7724872537288510741
