@@ -278,6 +278,8 @@ Vídeo: `posts/piscina.mp4`. Produto e fotos enviados pelo dono. Sem medida e se
 >
 > #publi #piscina #verao #achadinhos
 
+No Instagram, depois da linha do link de compra: 📲 Entra no nosso grupo de achadinhos: o link tá na bio! (o dono confirmou em 30/12 que o link do grupo está na bio)
+
 No Facebook, também: Mais achadinhos no nosso canal: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
 
 ## A caixa misteriosa, partes 5 e 6 (31/12, 12h e 20h30)
