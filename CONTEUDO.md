@@ -238,6 +238,12 @@ Vídeo: `posts/fareja3.mp4`. Estilo da parte 1, começando direto na surpresa (c
 
 ## A caixa misteriosa, partes 3 e 4 (30/12, 12h e 20h30)
 
+Parte 3 publicada em 30/12 às 12h02:
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7725112602417794324
+- Instagram: https://www.instagram.com/reel/Dhk7bL2Tmwu/
+- Facebook: https://www.facebook.com/reel/1712761713586997/
+
 Parte 3, `posts/caixa-parte3.mp4` (no Instagram e no TikTok; no Facebook, mais o link do canal e a linha de Publicidade):
 
 > Parte 3: a primeira noite do gatinho em casa 😹📦
