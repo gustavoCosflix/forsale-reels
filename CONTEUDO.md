@@ -293,6 +293,12 @@ No Facebook, também: Mais achadinhos no nosso canal: https://whatsapp.com/chann
 
 ## A caixa misteriosa, partes 5 e 6 (31/12, 12h e 20h30)
 
+Parte 5 publicada em 31/12 às 12h02:
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7725483615693344007
+- Instagram: https://www.instagram.com/reel/DhngNP-gLGx/
+- Facebook: https://www.facebook.com/reel/4847783672159644/
+
 Parte 5, `posts/caixa-parte5.mp4`:
 
 > Parte 5: o gatinho fez a lista de metas dele pra 2027 📝🐱🐶
@@ -358,3 +364,28 @@ Vídeo: `posts/tiktok-meudrone.mp4`. Marcar como conteúdo promocional da própr
 > Segue pra ver os próximos achadinhos. Publicidade.
 >
 > #drone #achadinhos #custobeneficio #comprasonline
+
+## Vídeos de 01/01 (12h e 20h30)
+
+A caixa misteriosa, parte 7, `posts/caixa-parte7.mp4` (12h). Votação do nome:
+
+> Parte 7: o gatinho sumiu no primeiro dia do ano! 😱🐱
+>
+> Ele ainda não tem nome. Vota aqui: Pipoca, Biscoito ou Bolinha? 👇
+> Personagem feito com IA.
+>
+> #novelinhas #anonovo #caramelo #ia
+
+O Fareja, 3 dicas antes de comprar, `posts/fareja-dicas.mp4` (20h30):
+
+> Eu comprei uma cama e veio desse tamanho 😂 3 dicas pra não cair nessa:
+>
+> 1. Veja a medida em centímetros
+> 2. Some o frete no preço
+> 3. Olhe as fotos de quem já comprou
+>
+> Salva pra próxima compra! Personagem feito com IA.
+>
+> #comprasonline #dicas #caramelo #ia
+
+No Facebook, nos dois, com o link do canal: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
