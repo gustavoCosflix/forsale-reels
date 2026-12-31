@@ -381,7 +381,7 @@ O Fareja, 3 dicas antes de comprar, `posts/fareja-dicas.mp4` (20h30):
 > Eu comprei uma cama e veio desse tamanho 😂 3 dicas pra não cair nessa:
 >
 > 1. Veja a medida em centímetros
-> 2. Some o frete no preço
+> 2. Soma o preço com o frete
 > 3. Olhe as fotos de quem já comprou
 >
 > Salva pra próxima compra! Personagem feito com IA.
