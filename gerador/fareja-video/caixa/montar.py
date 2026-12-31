@@ -70,7 +70,8 @@ for n,i in enumerate(ids):
         z=cv2.addWeighted(z,1.45,cv2.GaussianBlur(z,(0,0),2.4),-.45,0);tot+=1;cv2.imwrite(f'{D}/{tot:04d}.jpg',z,[1,94])
 f=open(G+'fareja/fogos.js').read();f=f[f.index('const css'):f.index('const S=[')].replace('O FAREJA · os fogos',{7:'O FAREJA · publicidade',8:'A CAIXA MISTERIOSA · parte 7',9:'O FAREJA · 3 dicas'}.get(pt,f'A CAIXA MISTERIOSA · parte {pt}'))
 f=f.replace("'<div class=ia>personagem feito com IA</div>'","''") # sem faixa no meio da tela (pedido do dono, 30/12); os avisos vão na legenda e no selo de IA
-cta=["Parte 2<br><b>hoje à noite</b>","Qual o nome dele?<br><b>Comenta aqui!</b>","Já aconteceu<br><b>com você?</b>","Manda pra quem<br><b>tem um bichinho</b>","Qual a sua meta?<br><b>Comenta aqui!</b>","Segue a gente<br><b>em 2027!</b>","O link tá<br><b>na legenda!</b>","Vota no nome!<br><b>Comenta aqui</b>","Salva pra<br><b>não esquecer!</b>"][pt-1]
+if pt>7:f=f.replace('top:290px','top:264px') # texto acima da cabeça, sem encostar no personagem
+cta=["Parte 2<br><b>hoje à noite</b>","Qual o nome dele?<br><b>Comenta aqui!</b>","Já aconteceu<br><b>com você?</b>","Manda pra quem<br><b>tem um bichinho</b>","Qual a sua meta?<br><b>Comenta aqui!</b>","Segue a gente<br><b>em 2027!</b>","O link tá<br><b>na legenda!</b>","<b>Comenta o nome!</b>","<b>Salva esse vídeo!</b>"][pt-1]
 f+=f"""const I_={json.dumps(ini)},N_={tot};
 const cta=u=>{{const k=back((u-D_[{E}].fim-.15)/.3);return k>0?`<div class=leg style="font-size:96px;transform:scale(${{k}})">{cta}</div>`:''}};
 const S={list(range(E+1))}.map(i=>({{h:'',cena:u=>`<div class=q><img decoding=sync src="_v/caixa{pt}/${{String(Math.max(1,Math.min(N_,I_[i]+Math.floor(u*30+1e-6)+1))).padStart(4,'0')}}.jpg"></div>`,html:u=>tit+(i=={E}&&u>D_[{E}].fim+.15?cta(u):leg(i,u))+ia}}));
