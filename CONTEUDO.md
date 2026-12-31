@@ -308,6 +308,12 @@ Parte 5, `posts/caixa-parte5.mp4`:
 >
 > #novelinhas #anonovo #caramelo #ia
 
+Parte 6 publicada em 31/12 às 20h31:
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7725614689052347666
+- Instagram: https://www.instagram.com/reel/DhoaZYrnKuF/
+- Facebook: https://www.facebook.com/reel/1143766365330996/
+
 Parte 6, `posts/caixa-parte6.mp4`:
 
 > Parte 6: ele chegou numa caixa sem nome, e virou família 🧡🎆
