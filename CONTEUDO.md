@@ -421,7 +421,7 @@ A caixa misteriosa, parte 8, `posts/caixa-parte8.mp4` (12h). Ainda sem votos, en
 
 O Fareja, janeiro chegou, `posts/fareja-janeiro.mp4` (20h30):
 
-> Janeiro chegou, e a carteira do Fareja sumiu do mapa 😂💸
+> Janeiro chegou, e a carteira do Fareja está vazia 😂💸
 >
 > E você, gastou demais em dezembro? Conta aqui 👇
 > Personagem feito com IA.
