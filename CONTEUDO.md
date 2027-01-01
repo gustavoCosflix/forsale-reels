@@ -373,6 +373,12 @@ Vídeo: `posts/tiktok-meudrone.mp4`. Marcar como conteúdo promocional da própr
 
 ## Vídeos de 01/01 (12h e 20h30)
 
+Parte 7 publicada em 01/01 às 12h03:
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7725854911937760518
+- Instagram: https://www.instagram.com/reel/DhqFE6oS1fc/
+- Facebook: https://www.facebook.com/reel/1692944972302491/
+
 A caixa misteriosa, parte 7, `posts/caixa-parte7.mp4` (12h). Votação do nome:
 
 > Parte 7: o gatinho sumiu no primeiro dia do ano! 😱🐱
