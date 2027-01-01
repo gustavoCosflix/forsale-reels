@@ -388,6 +388,12 @@ A caixa misteriosa, parte 7, `posts/caixa-parte7.mp4` (12h). Votação do nome:
 >
 > #novelinhas #anonovo #caramelo #ia
 
+3 dicas publicadas em 01/01 às 20h32:
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7725985790462872852
+- Instagram: https://www.instagram.com/reel/Dhq_TrChbJu/
+- Facebook: https://www.facebook.com/reel/1937318714293046/
+
 O Fareja, 3 dicas antes de comprar, `posts/fareja-dicas.mp4` (20h30):
 
 > Eu comprei uma cama e veio desse tamanho 😂 3 dicas pra não cair nessa:
@@ -401,3 +407,25 @@ O Fareja, 3 dicas antes de comprar, `posts/fareja-dicas.mp4` (20h30):
 > #comprasonline #dicas #caramelo #ia
 
 No Facebook, nos dois, com o link do canal: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+
+## Vídeos de 02/01 (12h e 20h30)
+
+A caixa misteriosa, parte 8, `posts/caixa-parte8.mp4` (12h). Ainda sem votos, então o gatinho "escolhe":
+
+> Parte 8: chamei o gatinho por três nomes, e ele só respondeu pra um 🍪🐱
+>
+> Você concorda com ele? Pipoca, Bolinha ou Biscoito? Comenta aqui 👇
+> Personagem feito com IA.
+>
+> #novelinhas #gatinho #caramelo #ia
+
+O Fareja, janeiro chegou, `posts/fareja-janeiro.mp4` (20h30):
+
+> Janeiro chegou, e a carteira do Fareja sumiu do mapa 😂💸
+>
+> E você, gastou demais em dezembro? Conta aqui 👇
+> Personagem feito com IA.
+>
+> #janeiro #humor #caramelo #ia
+
+No Facebook, com o link do canal: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
