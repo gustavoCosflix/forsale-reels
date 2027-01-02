@@ -257,6 +257,8 @@ Vídeo: `posts/cosflix-anuncio.mp4`. Gerador: `gerador/cosflix/` (voz sintética
 
 ## Anúncio do canal: "Ninguém te contou" (Facebook, para turbinar)
 
+Publicado no Facebook em 02/01/2027: https://www.facebook.com/reel/1193149696434923/
+
 Vídeo: `posts/forsale-conto.mp4`. Gerador: `gerador/conto/`. Sem preço, porque as ofertas mudam.
 
 **Texto principal**
