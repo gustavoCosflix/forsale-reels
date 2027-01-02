@@ -11,9 +11,9 @@ U=D.replace("wearing a plain bright orange bandana tied around his neck, ","bare
 P={
 "M1":U+"worried sad face with raised eyebrows, looking at the camera"+F+", both paws touching his own bare furry neck"+H+", bedroom"+E,
 "M2":U+"worried searching face looking down"+F+", standing beside a wicker laundry basket full of plain folded towels, one paw lifting a white towel"+H+", bedroom"+E,
-"M3":U+"very surprised face with wide eyes looking down at the kitten"+F+", sitting on a rug beside "+G+", the kitten wears a bright orange bandana tied around its neck and sits proudly"+H+", living room"+E,
+"M3":U+"very surprised face with wide eyes looking down at the kitten"+F+", standing upright on his hind legs on a rug with his arms relaxed, smooth furry belly, beside "+G+", the kitten wears a bright orange bandana tied around its neck and sits proudly"+H+", living room"+E,
 "M4":U+"tender happy closed smile, looking at the camera"+F+", holding "+G+" in his arms against his chest, the kitten wears a bright orange bandana around its neck"+H+", cozy living room"+E,
-"N1":D+"friendly clever face with one raised eyebrow, looking at the camera"+F+", holding one plain black smartphone in one paw"+H+", living room"+E,
+"N1":D+"friendly clever smiling face with one raised eyebrow, looking at the camera"+F+", sitting on a couch, holding one plain black rectangular smartphone upright in front of his chest with both paws"+H+", living room"+E,
 "N2":D+"excited happy face"+F+", standing behind a small metal shopping cart overflowing with plain brown cardboard boxes, both paws on the cart handle"+H+", living room"+E,
 "N3":D+"anxious impatient face with wide eyes staring at the phone"+F+", sitting on a couch holding one plain black smartphone close to his face with both paws"+H+", living room"+E,
 "N4":D+"confused puzzled face looking at the camera"+F+", sitting on a rug beside one open plain brown cardboard box, one paw on the box"+H+", living room"+E}

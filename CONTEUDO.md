@@ -429,3 +429,21 @@ O Fareja, janeiro chegou, `posts/fareja-janeiro.mp4` (20h30):
 > #janeiro #humor #caramelo #ia
 
 No Facebook, com o link do canal: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+
+## Vídeos de 03/01 (12h e 20h30)
+
+**12h, parte 9 (`posts/caixa-parte9.mp4`)**
+
+Parte 9: a minha bandana sumiu, e eu achei no lugar mais fofo da casa 🧡🐱
+Eu pego de volta ou deixo com ele? Comenta aqui 👇
+Personagem feito com IA.
+#novelinhas #gatinho #caramelo #ia
+
+**20h30, três tipos (`posts/fareja-tipos.mp4`)**
+
+Três tipos de gente que compra pela internet 😂📦
+Qual deles é você: 1, 2 ou 3? Comenta e marca aquele amigo 👇
+Personagem feito com IA.
+#comprasonline #humor #caramelo #ia
+
+No Facebook, antes das hashtags, entram o link do canal e o aviso de afiliado.
