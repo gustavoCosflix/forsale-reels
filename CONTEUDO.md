@@ -254,3 +254,19 @@ Vídeo: `posts/cosflix-anuncio.mp4`. Gerador: `gerador/cosflix/` (voz sintética
 > O aplicativo é apenas um player. Não inclui nem fornece canais, filmes, séries ou listas.
 
 **Título:** Conheça o Cosflix Player
+
+## Anúncio do canal: "Ninguém te contou" (Facebook, para turbinar)
+
+Vídeo: `posts/forsale-conto.mp4`. Gerador: `gerador/conto/`. Sem preço, porque as ofertas mudam.
+
+**Texto principal**
+
+> Ninguém te contou, mas eu te conto 🤫
+>
+> Tem um canal grátis no WhatsApp com achadinhos de ferramenta, casa e lazer, já com o link da loja.
+>
+> 👉 Entra aqui: https://whatsapp.com/channel/0029VbEQg9ZFy72I4yJwq21H
+>
+> Publicidade: o canal tem links de afiliado. Preço e estoque podem mudar.
+
+**Título:** Canal grátis de achadinhos
