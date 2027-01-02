@@ -410,6 +410,12 @@ No Facebook, nos dois, com o link do canal: https://whatsapp.com/channel/0029VbE
 
 ## Vídeos de 02/01 (12h e 20h30)
 
+Parte 8 publicada em 02/01 às 12h01:
+
+- TikTok: https://www.tiktok.com/@canalcosflix.26/video/7726225473583254785
+- Instagram: https://www.instagram.com/reel/DhspouOTIYb/
+- Facebook: https://www.facebook.com/reel/1380499337466910/
+
 A caixa misteriosa, parte 8, `posts/caixa-parte8.mp4` (12h). Ainda sem votos, então o gatinho "escolhe":
 
 > Parte 8: chamei o gatinho por três nomes, e ele só respondeu pra um 🍪🐱
